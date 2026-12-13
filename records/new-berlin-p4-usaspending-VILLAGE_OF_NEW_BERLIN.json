@@ -1,0 +1,25 @@
+{
+ "name": "VILLAGE OF NEW BERLIN",
+ "results": [
+  {
+   "internal_id": 98289114,
+   "Award ID": "EMW2016FO03751",
+   "Recipient Name": "VILLAGE OF NEW BERLIN",
+   "Award Amount": 85517.0,
+   "generated_internal_id": "ASST_NON_EMW2016FO03751_070"
+  },
+  {
+   "internal_id": 91889966,
+   "Award ID": "CPAP000001472565",
+   "Recipient Name": "VILLAGE OF NEW BERLIN",
+   "Award Amount": 1500000.0,
+   "generated_internal_id": "ASST_NON_CPAP000001472565_012"
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "hasNext": false,
+  "last_record_unique_id": null,
+  "last_record_sort_value": "None"
+ }
+}

@@ -1,0 +1,2972 @@
+VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+  ANNUAL FINANCIAL REPORT
+
+ For the Year Ended April 30, 2024
+                                   TABLE OF CONTENTS
+
+
+INDEPENDENT AUDITOR'S REPORT...          ........0 00.000 c cece
+
+
+FINANCIAL STATEMENTS
+
+  Statement of Net Position — Modified Cash Basis...................
+
+
+
+
+                                                                                               NOW
+  Statement of Activities - Modified Cash Basis                                            .
+  Governmental Funds — Balance Sheet — Modified Cash Basis .................
+  Reconciliation of Governmental Fund Balances
+     to the Statement of Net Position.   .... 0.0...
+                                                   eee
+  Governmental Funds — Statement of Revenue, Expenditures
+     and Changes in Fund Balance — Modified Cash Basis ....................
+  Reconciliation of Statement of Revenue, Expenditures,
+     and Changes in Fund Balance of Governmental
+     Funds to the Statement of Activities......... 0.0.0...      eee       eee eee
+  Statement of Net Position —- Modified Cash Basis — Proprietary Funds......
+  Statement of Revenues, Expenses and Changes in Fund Net Position
+     Modified Cash Basis — Proprietary Funds..............
+                                                  000.000 eee eee
+  Statement of Cash Flows — Modified Cash Basis — Proprietary Funds...........
+  Notes to the Financial Statements... ......6...
+                                           60000. cece bee eee                  wea
+
+
+OTHER INFORMATION
+
+
+  General Fund — Schedule of Revenue, Expenditures
+     and Changes in Fund Balance — Budget and Actual - Modified Cash Basis... .
+  General Fund — Schedule of Expenditures
+     Budget and Actual — Modified Cash Basis.     .... 2.0.2...
+  TIF District Fund — Schedule of Revenue, Expenditures
+     and Changes in Fund Balance — Budget and Actual — Modified Cash Basis. . . .
+  Motor Fuel Tax Fund — Schedule of Revenue, Expenditures
+     and Changes in Fund Balance — Budget and Actual — Modified Cash Basis...          .
+  Multiyear Schedule of Changes in Net Pension Liability and Related Ratios —
+     Illinois Municipal Retirement Fund... 2.0.0.0...
+                                               00000000 eee eee
+  Multiyear Schedule of Contributions-lIllinois Municipal Retirement Fund.........
+  Notes to Other Information...   0.0.0.0.   ee eee                             wesc
+  Schedule of Equalized Assessed Valuations, Tax Levies,
+     Rates, Extensions and Collections. ...........0.. 00sec             eee
+
+
+INDEPENDENT AUDITOR'S REPORT ON INTERNAL CONTROL OVER
+  FINANCIAL REPORTING AND ON COMPLIANCE AND OTHER MATTERS
+  BASED ON AN AUDIT OF FINANCIAL STATEMENTS PERFORMED IN
+  ACCORDANCE WITH GOVERNMENT AUDITING STANDARDS. ...... 2.000.055 +
+                      ZUMBAHLEN, EYTH, SURRATT, FOOTE & FLYNN, LTD
+                                     Certified Public Accountants
+
+
+CYNTHIA S. FOOTE, CPA                     1395 Lincoln Avenue                                       + MEMBERS -
+VALERIE L. FLYNN, CPA                Jacksonville, Illinois       62650                 ILLINOIS SOCIETY OF CPA
+ADAM R. WITHEE, CPA                           217-245-5121                          AMERICAN INSTITUTE OF CPA
+SUZANNE M. STECKEL, CPA                    Fax: 217-243-3356
+                                       E-mail: staff@zescpa.com
+
+
+
+
+                                      Independent Auditor's Report
+
+
+   Honorable Mayor and Members
+    of the Village Board
+   Village of New Berlin, Illinois
+
+   Report on the Audit of the Financial Statements
+
+
+   Qualified and Unmodified Opinions
+
+   We have audited the financial statements of the governmental activities, the business-type
+   activities and each major fund of Village of New Berlin, Illinois, as of and for the year ended April
+   30, 2024, and the related notes to the financial statements, which collectively comprise Village
+   of New Berlin, Illinois’ basic financial statements as listed in the table of contents.
+
+   Summary of Opinions
+
+
+    Opinion Unit                                          Type of Opinion
+
+    Governmental Activities                               Qualified
+
+    Business-Type Activities                              Unmodified
+
+    General Fund                                          Qualified
+
+    T.LF. Fund                                            Unmodified
+
+    Motor Fuel Tax Fund                                   Unmodified
+
+    Water Fund                                            Unmodified
+
+    Sewer Fund                                            Unmodified
+
+    Internet Fund                                         Unmodified
+
+
+
+
+   Unmodified Opinions on Business-Type Activities, Major Funds: T.I.F. Fund, Motor Fuel
+   Tax Fund, Water Fund, Sewer Fund and Internet Fund
+
+   In our opinion, the accompanying financial statements present fairly, in all material respects, the
+   respective modified cash basis financial position of the business-type activities and the following
+   major funds: T.I.F. Fund, Motor Fuel Tax Fund, Water Fund, Sewer Fund and Internet Fund of
+   Village of New Berlin, Illinois as of April 30, 2024, and the respective changes in financial
+   position — modified cash basis and, where applicable, cash flows — modified cash basis, thereof
+   for the year then ended in accordance with the modified cash basis of accounting described in
+   Note 1.
+                                                      1
+Qualified Opinions on Governmental Activities and General Fund
+
+In our opinion, except for the effects, of the matter described in the Basis for Qualified Opinion
+section, the accompanying financial statements present fairly, in all material respects, the
+respective modified cash basis financial position of the governmental activities and the General
+Fund of Village of New Berlin, Illinois, as of April 30, 2024, and the respective changes in
+financial position-modified cash basis and, where applicable, cash flows-modified cash basis,
+thereof for the year then ended in accordance with the modified cash basis of accounting
+described in Note 1.
+
+
+Basis for Qualified and Unmodified Opinions
+
+We conducted our audit in accordance with auditing standards generally accepted in the United
+States of America (GAAS) and the standards applicable to financial audits contained in
+Government Auditing Standards (GAS), issued by the Comptroller General of the United States.
+Our responsibilities under those standards are further described in the Auditor's Responsibilities
+for the Audit of the Financial Statements section of our report. We are required to be
+independent of Village of New Berlin, Illinois and to meet our other ethical responsibilities, in
+accordance with the relevant ethical requirements relating to our audit. We believe that the audit
+evidence we have obtained is sufficient and appropriate to provide a basis for our qualified and
+unmodified audit opinions.
+
+Matter Giving Rise to Qualified Opinions on Governmental Activities and General Fund
+
+Management has not provided sufficient appropriate audit evidence that the Village is eligible to
+receive the large overpayments of payroll taxes (and related interest) in the amount of $84,170
+from the Department of the Treasury reported as revenue in the Governmental Activities and
+General Fund. The total overpayments received are material to the General Fund and the
+Governmental Activities.     Due to the modified cash basis of accounting, the overpayments are
+included in the General Fund and Governmental Activities as other revenue. If these
+overpayments should not have been received by the Village, the payback to the Department of
+the Treasury would have a significant effect on a joint cash account which is shared by several
+funds including the Motor Fuel Tax Fund which is restricted. At April 30, 2024, this joint cash
+account did not have a balance sufficient to cover a payback of these refunds. See note 15 for
+additional information.
+
+Emphasis of Matter — Basis of Accounting
+
+We draw attention to Note 1 of the financial statements, which describes the basis of
+accounting. The financial statements are prepared on the modified cash basis of accounting,
+which is a basis of accounting other than accounting principles generally accepted in the United
+States of America. Our opinions are not modified with respect to this matter.
+
+Responsibilities of Management for the Financial Statements
+
+Management is responsible for the preparation and fair presentation of the financial statements
+in accordance with the modified cash basis of accounting described in Note 1, and for
+determining that the modified cash basis of accounting is an acceptable basis for the
+preparation of the financial statements in the circumstances.
+
+                                                 2:
+Management is also responsible for the design, implementation, and maintenance of internal
+control relevant to the preparation and fair presentation of financial statements that are free from
+material misstatement, whether due to fraud or error.
+
+
+In preparing the financial statements, management is required to evaluate whether there are
+conditions or events, considered in the aggregate, that raise substantial doubt about Village of
+New Berlin, Illinois’ ability to continue as a going concern for twelve months beyond the financial
+statement date, including any currently known information that may raise substantial doubt
+shortly thereafter.
+
+
+Auditor’s Responsibilities for the Audit of the Financial Statements
+
+Our objectives are to obtain reasonable assurance about whether the financial statements as a
+whole are free from material misstatement, whether due to fraud or error, and to issue an
+auditor’s report that includes our opinions. Reasonable assurance is a high level of assurance
+but is not absolute assurance and therefore is not a guarantee that an audit conducted in
+accordance with GAAS and GAS will always detect a material misstatement when it exists. The
+risk of not detecting a material misstatement resulting from fraud is higher than for one resulting
+from error, as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or
+the override of internal control. Misstatements are considered material if there is a substantial
+likelihood that, individually or in the aggregate, they would influence the judgment made by a
+reasonable user based on the financial statements.
+
+In performing an audit in accordance with GAAS and GAS, we:
+
+        e   Exercise professional judgment and maintain professional skepticism throughout the
+            audit.
+
+
+        e   Identify and assess the risks of material misstatement of the financial statements,
+            whether due to fraud or error, and design and perform audit procedures responsive
+            to those risks. Such procedures include examining, on a test basis, evidence
+            regarding the amounts and disclosures in the financial statements
+
+       e    Obtain an understanding of internal control relevant to the audit in order to design
+            audit procedures that are appropriate in the circumstances, but not for the purpose of
+            expressing an opinion on the effectiveness of Village of New Berlin, Illinois’ internal
+            control. Accordingly, no such opinion is expressed.
+
+       e    Evaluate the appropriateness of accounting policies used and the reasonableness of
+            significant accounting estimates made by management, as well as evaluate the
+            overall presentation of the financial statements.
+
+       e    Conclude whether, in our judgment, there are conditions or events, considered in the
+            aggregate, that raise substantial doubt about Village of New Berlin, Illinois’ ability to
+            continue as a going concern for a reasonable period of time.
+
+We are required to communicate with those charged with governance regarding, among other
+matters, the planned scope and timing of the audit, significant audit findings, and certain internal
+control—related matters that we identified during the audit.
+Other Information
+
+
+Management is responsible for the other information. The other information comprises the
+budgetary comparison information on pages 39 through 43, multiyear schedule of changes in
+net pension liability and related ratios- Illinois Municipal Retirement Fund, multiyear schedule of
+contributions — Illinois Municipal Retirement Fund on pages 44 and 45, notes to the other
+information on pages 46 and 47 and the schedule of equalized assessed valuations, tax levies,
+rates, extensions and collections on page 48 but does not include the basic financial statements
+and our auditor's report thereon. Our opinions on the basic financial statements do not cover the
+other information, and we do not express an opinion or any form of assurance thereon. In
+connection with our audit of the basic financial statements, our responsibility is to read the other
+information and consider whether a material inconsistency exists between the other information
+and the basic financial statements, or the other information otherwise appears to be materially
+misstated. If, based on the work performed, we conclude that an uncorrected material
+misstatement of the other information exists, we are required to describe it in our report.
+
+Other Reporting Required by Government Auditing Standards
+
+In accordance with Government Auditing Standards, we have also issued our report dated
+November 20, 2024, on our consideration of Village of New Berlin, Illinois’ internal control over
+financial reporting and on our tests of its compliance with certain provisions of laws, regulations,
+contracts, and grant agreements and other matters. The purpose of that report is solely to
+describe the scope of our testing of internal control over financial reporting and compliance and
+the results of that testing, and not to provide an opinion on the effectiveness of internal control
+over financial reporting or on compliance. That report is an integral part of an audit performed in
+accordance with Government Auditing Standards in considering Village of New Berlin, Illinois’
+internal control over financial reporting and compliance.
+
+
+
+
+      Ger                 Mla, GE A ete La Bip, SU.
+
+
+
+
+Jacksonville, Illinois
+November 20, 2024
+                                 VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+                     STATEMENT OF NET POSITION - MODIFIED CASH BASIS
+
+
+                                             April 30, 2024
+
+
+
+                                                 Governmental        Business-Type
+                                                   Activities          Activities      Total
+
+ASSETS
+   Cash and Cash Equivalents                 $          276,694 $          248,764 $    525,458
+   Internal Balances                                   1,206,632         (1,206,632)           0
+   Capital assets not being Depreciated                  89,202              68,357     157,559
+   Capital Assets, Net of Accumulated
+      Depreciation                                     1,983,340         6,928,588     8,911,928
+
+      Total Assets                                     3,555,868         6,039,077     9,594,945
+
+LIABILITIES
+   Due Within One Year
+      Payroll Taxes Payable                               3,254                           3,254
+      Loan Payable                                       30,192              86,333     116,525
+   Noncurrent Liabilities:
+      Due in More than One Year
+          Loan Payable                                   56,985          3,077,158     3,134,143
+
+      Total Liabilities                                  90,431          3,163,491     3,253,922
+
+NET POSITION
+   Net Investment in Capital Assets                    1,985,365         3,833,454     5,818,819
+   Restricted for:
+       Fire Protection                                   30,109                          30,109
+      Audit                                              42,627                          42,627
+      Tort                                              172,618                         172,618
+       Police Vehicle Fund                                  320                             320
+       Retirement                                        12,576                          12,576
+      Tax Increment Financing                           194,753                         194,753
+       Public Works                                     135,832                         135,832
+   Unrestricted                                         891,237            (957,868)    (66,631)
+
+      Total Net Position                     $         3,465,437 $       2,875,586 $   6,341,023
+
+
+
+
+                             See accompanying notes to financial statements
+
+                                                   5
+                               VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+                     STATEMENT OF ACTIVITIES - MODIFIED CASH BASIS
+
+                                   Year Ended April 30, 2024
+
+
+                                                                            Program Revenues
+                                                                                        Operating
+                                                                       Charges for     Grants and
+                                                    Expenses            Services       Contributions
+Functions/Programs
+   Governmental Activities:
+      General Government                      $        411,074    $         25,110 $
+      Public Safety                                    100,013               1,316
+      Public Works                                     693,485                               60,593
+      Culture and Recreation                            40,892                                  100
+
+          Total Governmental Activities              1,245,464              26,426           60,693
+
+   Business-Type Activities:
+      Water                                            469,052            402,426
+      Sewer                                            247,623            341,588
+      Internet                                         235,298            217,010
+
+          Total Business-Type Activities               951,973             961,024                  (e}
+
+          Total Primary Government            $      2,197,437 $          987,450 $          60,693
+
+
+                                           General Revenues
+                                                  Taxes:
+                                                   Property Tax
+                                                  Intergovernmental:
+                                                   Sales Tax
+                                                    Income Tax
+                                                   Replacement Tax
+                                                   Use Tax
+                                                   Excise Tax
+                                                   Video Gaming Tax
+                                                   Cannabis Use Tax
+                                                  Interest
+                                                  Other Income
+
+                                              Total General Revenues
+
+                                                  Change in Net Position
+
+                                           Net Position-Beginning
+
+                                           Net Position-Ending
+      Program
+     Revenues            Net (Expense) Revenue and Changes in Net Position
+       Capital
+     Grants and          Governmental         Business-Type
+    Contributions          Activities            Activities       Total
+
+
+                     $        (385,964) $                     $    (385,964)
+                               (98,697)                              (98,697)
+                              (632,892)                            (632,892)
+         150,000              109,208                               109,208
+
+         150,000            (1,008,345)                           (1,008,345)
+
+
+
+                                                   (66,626)          (66,626)
+                                                    93,965           93,965
+                                                   (18,288)          (18,288)
+
+
+                 0                                   9,051            9,051
+
+
+$        150,000            (1,008,345)              9,051         (999,294)
+
+
+
+
+                              525,754                               525,754
+
+                              127,675                               127,675
+                              226,089                               226,089
+                               11,856                                11,856
+                               52,751                                52,751
+                                 2,096                                2,096
+                               43,089                                43,089
+                                 2,143                                2,143
+                                1,141                1,693            2,834
+                               84,170                                84,170
+
+                             1,076,764               1,693        1,078,457
+
+                               68,419               10,744           79,163
+
+                            3,397,018            2,864,842        6,261,860
+
+
+                     $      3,465,437 _ $        2,875,586 $      6,341,023
+
+
+             See accompanying notes to financial statements
+
+                                          6
+                                  VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+                                          GOVERNMENTAL FUNDS
+                               BALANCE SHEET - MODIFIED CASH BASIS
+
+
+                                              April 30, 2024
+
+
+
+                                                                 TILE.              Motor             Total
+                                            General             District           Fuel Tax       Governmental
+                                             Fund                Fund               Fund             Funds
+
+
+ASSETS
+
+
+Cash and Cash Equivalents             $       13,125        $    194,753 $           68,816   $       276,694
+Due From Other Funds                       13222; 423                                               1,289,139
+
+
+         Total Assets                 $    1,235,248        $    194,753 $          135,832_$       1,565,833
+
+
+
+LIABILITIES AND FUND BALANCE
+
+Liabilities:
+    Payroll Taxes Payable             $        3,254 $                         $                        3,254
+    Due to Other Funds                        82,507                                                   82,507
+
+         Total Liabilities                    85,761                       0                           85,761
+
+Fund Balance:
+    Nonspendable                           1,099,911                                                1,099,911
+    Restricted for:
+         Fire Protection                      30,109                                                   30,109
+         Audit                                42,627                                                   42,627
+         Tort                                172,618                                                  172,618
+         Police Vehicle Fund                     320                                                     320
+         Retirement                           12,576                                                   12,576
+         Tax Increment Financing                                 194,753                              194,753
+         Public Works                                                               135,832           135,832
+    Unassigned                              (208,674)                                                (208,674)
+
+         Total Fund Balance                1,149,487             194,753            135,832         1,480,072
+
+    Total Liabilities and
+               Fund Balance           $1,235,248            $    194,753 $          135,832   $     1,565,833
+
+
+
+
+                              See accompanying notes to financial statements
+
+                                                       ve
+                              VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+             RECONCILIATION OF GOVERNMENTAL FUND BALANCES TO THE
+                                STATEMENT OF NET POSITION
+
+
+                                           April 30, 2024
+
+
+
+
+Total Fund Balances - Total Governmental Funds                                $   1,480,072
+
+
+Capital assets used in governmental activities are not financial resources,
+   and therefore are not reported in the governmental funds.                      2,072,542
+
+
+Long-term liabilities are not due and payable in the current period, and
+   therefore are not reported in the governmental funds balance sheet.              87,177)
+
+
+Total Net Position of Governmental Activities                                 $   3,465,437
+
+
+
+
+                        See accompanying notes to financial statements
+
+                                                8
+                                VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+                                         GOVERNMENTAL FUNDS
+                         STATEMENT OF REVENUE, EXPENDITURES
+                   AND CHANGES IN FUND BALANCE - MODIFIED CASH BASIS
+
+                                         Year Ended April 30, 2024
+
+
+
+                                                             TUE             Motor                Total
+                                            General         District       Fuel Tax           Governmental
+                                             Fund            Fund            Fund                Funds
+REVENUE
+   Taxes                             $        125,329 $       400,425 $                   $       525,754
+   Intergovernmental                          615,699                         60,593              676,292
+   Licenses and Permits                        22,847                                              22,847
+   Fines and Penalties                          1,316                                               1,316
+   Interest                                       598                436            107             1,141
+   Other                                       86,533                                              86,533
+
+          Total Revenue                       852,322         400,861         60,700            1,313,883
+
+EXPENDITURES
+   Current:
+      General Government                      265,097         116,449                             381,546
+      Public Safety                            98,987                                              98,987
+      Public Works                            593,133                         57,777              650,910
+      Culture and Recreation                      750                                                 750
+   Capital Outlay                              95,960         140,000                             235,960
+   Debt Service                                19,959                                              19,959
+
+          Total Expenditures                1,073,886         256,449         57,777            1,388,112
+
+   Excess (Deficiency) of
+      Revenues Over Expenditures             (221,564)        144,412          2,923              (74,229)
+
+OTHER FINANCING SOURCES (USES)
+   Proceeds from Long Term Debt                69,912                                              69,912
+   Interfund Operating Transfer                  (814)               814                                0
+
+          Total Other Financing
+              Sources (Uses)                   69,098                814              0            69,912
+
+   Net Change in Fund Balance                (152,466)        145,226          2,923               (4,317)
+
+FUND BALANCE, BEGINNING                     1,301,953          49,527        132,909            1,484,389
+
+FUND BALANCE, ENDING                 $      1,149,487 _$      194,753 $      135,832 $          1,480,072
+
+
+
+
+                            See accompanying notes to financial statements
+
+                                                      9
+                                 VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+RECONCILIATION OF STATEMENT OF REVENUE, EXPENDITURES, AND CHANGES IN FUND
+         BALANCE OF GOVERNMENTAL FUNDS TO THE STATEMENT OF ACTIVITIES
+
+
+                                     Year Ended April 30, 2024
+
+
+
+
+Amounts reported for governmental activities in the statement of activities are different because:
+
+
+
+Net Change in Fund Balances - Total Governmental Funds                                $      (4,317)
+
+
+Governmental funds report capital outlay as expenditures. However, in the
+   Statement of Activities, the cost of those assets are allocated over their
+   estimated useful life and reported as depreciation expense. The
+   adjustments are as follows:
+            Capital Outlay                                                                  235,388
+            Depreciation Expense                                                           (110,757)
+
+
+
+The issuance of long-term debt provides current financial resources to
+   governmental funds, while the repayment of the principal of long-term
+   debt consumes the current financial resources of governmental funds.
+   Neither transaction, however, has any effect on net position. These
+   differences in the treatment of long-term debt are as follows:
+           Proceeds from long-term debt                                                     (69,912)
+           Debt principal payments                                                           18,017
+
+
+Change in Net Position of Governmental Activities                                     $     68,419
+
+
+
+
+                        See accompanying notes to financial statements
+
+
+                                                10
+                                        VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+                             STATEMENT OF NET POSITION - MODIFIED CASH BASIS
+                                              PROPRIETARY FUNDS
+
+
+                                     Business-Type Activities - Enterprise Funds
+
+
+                                                   April 30, 2024
+                                                                                                                Total
+                                                        Water            Sewer           Internet             Enterprise
+                                                         Fund             Fund             Fund                 Funds
+ASSETS
+   Current Assets:
+      Cash and Cash Equivalents                     $   182,521     $      66,243   $                   $        248,764
+      Due from Other Funds                               47,065            82,433                                129,498
+
+
+         Total Current Assets                           229,586           148,676                   0            378,262
+
+
+   Non-current Assets:
+      Capital Assets not being Depreciated                  6,007         62,350                                  68,357
+      Capital Assets, Net of Accumulated
+         Depreciation                                   376,177         4,343,900       2,208,511             6,928,588
+      Due from Other Funds                               97,132          741,902                                839,034
+
+         Total Non-current Assets                       479,316         5,148,152       2,208,511              7,835,979
+
+      Total Assets                                      708,902         5,296,828       2,208,511             8,214,241
+
+LIABILITIES
+   Current Liabilities
+      Due To Other Funds                                                  20,781          215,438               236,219
+      Note Payable                                          9,079          4,183                                  13,262
+      EPA Loan Payable                                                    73,071                                  73,071
+
+         Total Current Liabilities                          9,079         98,035          215,438               322,552
+
+   Noncurrent Liabilities:
+      Due To Other Funds                                                                1,938,945              1,938,945
+      Note Payable                                          1,280           1,280                                 2,560
+      EPA Loan Payable                                                  3,074,598                             3,074,598
+
+         Total Noncurrent Liabilities                       1,280       3,075,878       1,938,945             5,016,103
+
+         Total Liabilities                               10,359         3,173,913       2,154,383             5,338,655
+
+NET POSITION
+   Net Investment in Capital Assets                     371,825         1,253,118       2,208,511             3,833,454
+   Unrestricted                                         326,718          869,797        (2,154,383)             (957,868)
+
+      Total Net Position                            $698,543 $          2,122,915   $      54,128       $__   2,875,586
+
+
+
+
+                                 See accompanying notes to financial statements
+
+                                                        1
+                                    VILLAGE OF NEW BERLIN, ILLINOIS
+
+          STATEMENT OF REVENUES, EXPENSES AND CHANGES IN FUND NET POSITION -
+                                           MODIFIED CASH BASIS
+                                           PROPRIETARY FUNDS
+                                  Business-Type Activities - Enterprise Funds
+
+
+                                          Year Ended April 30, 2024
+
+
+                                                                                                               Total
+                                                      Water              Sewer           Internet            Enterprise
+                                                      Fund                Fund            Fund                 Funds
+OPERATING REVENUE
+   Charges for Service                           $_   402,426 $          341,588 $       217,010 $             961,024
+
+      Total Operating Revenue                         402,426            341,588         217,010               961,024
+
+OPERATING EXPENSES
+   Salaries                                            35,307             20,920                                56,227
+   Payroll Taxes                                        2,796               1,711                                4,507
+   Employee Benefits                                    5,430                                                    5,430
+   Water Purchased                                    291,965                                                  291,965
+   Repairs and Maintenance                             36,135              14,526           3,727               54,388
+   Professional Services                               41,380              36,964           2,969               81,313
+   Office Expense                                       3,797               3,537                                7,334
+   Advertising                                                                                                         0
+  Utilities                                                9,782           19,229        138,795               167,806
+   Telephone                                                 776            1,157                                 4,933
+   Water Testing                                           2,581            1,200                                 3,781
+   Insurance                                               6,877            6,877                                13,754
+   Automotive Fuel/Oil                                     2,014                                                  2,014
+   Rentals                                                501                 880                                1,381
+   Depreciation                                        26,966              54,096          89,115              170,177
+   Miscellaneous                                        2,272               3,513             692                6,477
+
+      Total Operating Expenses                        468,579            164,610         235,298               868,487
+
+         Operating Income (Loss)                      (66,153)           176,978          (18,288)              92,537
+
+NONOPERATING REVENUE (EXPENSES)
+   Interest Income                                         1,398             295                                  1,693
+   Interest Expense                                         (473)         (83,013)                              (83,486)
+     Total Non-Operating Revenue (Expenses)                 925           (82,718)                  0           (81,793)
+
+         Income (Loss) Before Transfers               (65,228)             94,260         (18,288)              10,744
+
+TRANSFERS
+   Transfers In (Out)                                          0                                 ie}                   ie}
+
+         Change in Net Position                       (65,228)            94,260          (18,288)               10,744
+
+TOTAL NET POSITION, BEGINNING                         763,771           2,028,655          72,416            2,864,842
+
+TOTAL NET POSITION, ENDING                       $    698,543       $   2,122,915    $     54,128       $_   2,875,586
+
+
+
+                             See accompanying notes to financial statements
+
+                                                      12
+                                    VILLAGE OF NEW BERLIN, ILLINOIS
+
+                        STATEMENT OF CASH FLOWS - MODIFIED CASH BASIS
+                                            PROPRIETARY FUNDS
+
+
+                                  Business-Type Activities - Enterprise Funds
+
+
+                                           Year Ended April 30, 2024
+
+
+                                                                                                           Total
+                                                     Water              Sewer         Internet           Enterprise
+                                                      Fund               Fund          Fund                Funds
+CASH FLOWS FROM OPERATING ACTIVITIES
+   Cash Received from Customers                  $   402,426 $          341,588 $     217,010        $     961,024
+   Cash Payments to Suppliers for
+     Goods and Services                              (398,080)           (87,883)     (146,183)            (632,146)
+   Cash Payments to Employees for Services            (43,533)           (22,631)                           (66,164)
+
+      Net Cash Provided (Used) by
+        Operating Activities                          (39,187)          231,074         70,827             262,714
+
+CASH FLOWS FROM CAPITAL AND RELATED
+   FINANCING ACTIVITIES
+     Acquisition and Construction of
+         Capital Assets                                                 (503,758)     (181,253)           (685,011)
+      Interfund Loan Received                                             20,781       110,426             131,207
+      Interfund Loans Paid                           (146,698)                 0                          (146,698)
+      Interest Paid on Bonds, Notes
+        and Lease Obligations                               (473)        (83,013)                           (83,486)
+     Principal Paid on Bonds, Notes
+        and Lease Obligations                          (7,462)          (187,182)                         (194,644)
+     Proceeds of Long Term Debt                                         515,676                            515,676
+
+     Net Cash Provided (Used) by Capital
+        and Related Financing Activities             (154,633)          (237,496)      (70,827)           (462,956)
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+   Interest on Investments                                 1,398            295                               1,693
+
+     Net Cash Provided (Used) by
+        Investing Activities                               1,398            295               ie)             1,693
+
+     Net Increase (Decrease) in Cash
+        and Cash Equivalents                         (192,422)            (6,127)                0        (198,549)
+
+CASH AND CASH EQUIVALENTS, BEGINNING                 374,943             72,370                  0         447,313
+
+CASH AND CASH EQUIVALENTS, ENDING                $182,521           $    66,243 _ $              0   $     248,764
+
+
+
+
+                                See accompanying notes to financial statements
+
+                                                      13
+                                    VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+                          STATEMENT OF CASH FLOWS - MODIFIED CASH BASIS
+                                             PROPRIETARY FUNDS
+
+
+                                 Business-Type Activities - Enterprise Funds
+
+
+                                            Year Ended April 30, 2024
+
+
+                                                                                                        Total
+                                                        Water           Sewer         Internet        Enterprise
+                                                         Fund           Fund           Fund             Funds
+Reconciliation of Operating Income (Loss)
+   to Net Cash Provided (Used) by Operating
+   Activities:
+      Operating Income (Loss)                     $      (66,153) $     176,978   $    (18,288)   $      92,537
+      Adjustments to Reconcile Operating
+          Income (Loss) to Net Cash Provided
+          (Used) by Operating Activities:
+             Depreciation Expense                        26,966          54,096        89,115           170,177
+
+Net Cash Provided (Used) by
+   Operating Activities                           $__    (39,187)   $   231,074   $    70,827     $     262,714
+
+
+
+
+                              See accompanying notes to financial statements
+
+
+                                                        14
+                                 VILLAGE OF NEW BERLIN, ILLINOIS
+                           NOTES TO THE FINANCIAL STATEMENTS
+                                               April 30, 2024
+
+
+Note 1.   Summary of Significant Accounting Policies
+
+
+          1.   — Introduction
+
+
+          The accounting         and     reporting framework and   the   more significant accounting
+          principles and practices of Village of New Berlin, Illinois are discussed in subsequent
+          sections of this       Note.     The remainder of the    Notes are organized to provide
+          explanations, including required disclosures, of the Village’s financial activities.
+
+
+          A.    Financial Reporting Entity
+
+
+          The Village of New Berlin, Illinois operates under a charter as a Village under a
+          President-Board form of Government and provides the following services as
+          authorized by the Statutes of the State of Illinois: Public Safety (Police), Streets,
+          Recreation, Water, Sewerage, Internet, and General Administrative Services.
+
+          The Village's financial statements include the accounts of all Village operations. The
+          criteria for including organizations within the Village's reporting entity, as set forth in
+          GASB No. 61, "The Financial Reporting Entity: Omnibus an amendment of GASB
+          Statements No. 14 and No. 34", is financial accountability. A component unit is
+          included in the Village’s reporting entity if it is both fiscally dependent on the Village
+          (the primary government) and there is a potential for the component unit to provide
+          specific financial benefits to, or impose specific financial burdens on the primary
+          government. The primary government is required to consider other organizations for
+          which the nature and significance of their relationship with the primary government
+          are such that exclusion would cause the reporting entity's financial statements to be
+          misleading or incomplete. Based upon the application of the criteria for inclusion as
+          set forth in GASB No. 61, “The Financial Reporting Entity: Omnibus an amendment of
+          GASB Statements No. 14 and No. 34”, there are no component units.
+
+          B.    Government-Wide and Fund Financial Statements
+
+          The government-wide financial statements include the statement of net position and
+          the statement of activities. These financial statements report information on all of the
+          nonfiduciary activities of the Village. Individual funds are not displayed but the
+          statements distinguish governmental activities, generally supported by taxes and
+          Village general revenues, from business-type activities, generally financed in whole or
+          in part with fees charged to external customers.
+
+          The statement of activities reports the expenses of a given function offset by program
+          revenues directly connected with the functional program. A function is an assembly
+          of similar activities and may include portions of a fund or summarize more than one
+          fund to capture the expenses and program revenues associated with a distinct
+          functional activity.
+
+
+
+
+                                                    15
+                          NOTES TO THE FINANCIAL STATEMENTS
+
+Note 1.   Summary of Significant Accounting Policies (Continued)
+
+
+          B. Government-Wide and Fund Financial Statements (Continued)
+
+
+          Program revenues include 1) charges for services which report fees, fines and
+          forfeitures, and other charges to users of the Village’s services; 2) operating grants
+          and   contributions   which   finance   annual   operating   activities   including   restricted
+          investment income; and 3) capital grants and contributions which fund the acquisition,
+          construction, or rehabilitation of capital assets and include fees to developers. These
+          revenues are subject to externally imposed restrictions to these program uses. Taxes
+          and other revenue sources not properly included with program revenues are reported
+          as general revenues.
+
+
+          Fund financial statements are provided for governmental funds and proprietary funds.
+          Major individual governmental and enterprise funds are reported in a separate
+          column with composite columns for non-major funds.
+
+
+          C.    Measurement Focus, Basis of Accounting and Financial Statement Presentation
+
+          In the government-wide Statement of Net Position and Statement of Activities and the
+          fund financial statements, governmental and business-like activities are presented
+          using a modified cash basis of accounting. This basis recognizes assets, liabilities,
+          net position/fund equity, revenues, and expenditures/expenses when they result from
+          cash transactions, with a provision for capitalizing the cost of property and equipment
+          over certain thresholds and recording depreciation in the government-wide
+          statements and proprietary fund statements. In addition, liabilities for long term debt
+          are reported in the government-wide statements and the proprietary fund statements.
+          This basis is a comprehensive basis of accounting other than accounting principles
+          generally accepted in the United States of America
+
+          As a result of the use of this modified cash basis of accounting, certain assets and
+          their related revenues (such as accounts receivable and revenue for billed or
+          provided services not yet collected) and certain liabilities and their related expenses
+          (such as accounts payable and expenses for goods or services received but not yet
+          paid, and accrued expenses and liabilities) are not recorded in these financial
+          statements.
+
+
+          If the Village utilized the basis of accounting recognized as generally accepted, the
+          fund financial statements for governmental funds would use the modified accrual
+          basis of accounting, while the fund financial statements for proprietary fund types
+          would use the accrual basis of accounting. All government-wide financials would be
+          presented on the accrual basis of accounting.
+
+          The government-wide statements include the reclassification or elimination of internal
+          activity (between or within funds). However, internal eliminations do not include utility
+          services provided to Village departments.          Reimbursements are reported as
+          reductions to expenses.       Internal activity is not eliminated in proprietary fund
+          statements.
+
+
+
+                                                  16
+                             NOTES TO THE FINANCIAL STATEMENTS
+
+Note 1.    Summary of Significant Accounting Policies (Continued)
+
+
+           C.   Measurement Focus, Basis of Accounting and Financial Statement Presentation
+                (Continued)
+
+           Operating income reported in proprietary fund financial statements includes revenues
+          and expenses related to the primary, continuing operations of the fund. Principal
+          operating revenues for proprietary funds are charges to customers for sales or
+          services. Principal operating expenses are the costs of providing goods or services
+          and include administrative expenses and depreciation of capital assets.       Other
+          revenues and expenses are classified as non-operating in the financial statements.
+
+
+          When both restricted and unrestricted resources are available for use, it is the
+          Village's policy to use restricted resources first, then unrestricted resources as
+          needed. Restricted assets and liabilities payable from restricted assets current in
+          nature     are   reported   with   current    assets   and   current   liabilities   in   the   financial
+          statements.
+
+
+          During the year ending April 30, 2023, the Village implemented GASB Statements
+          No. 87, Leases.
+
+
+          Management considered the effects of GASB Statement No. 96, Subscription-Based
+          Information Technology Arrangements, but did not adopt GASB Statement No. 96
+          due to the use of the modified cash basis of accounting.
+
+          The Village reports the following major governmental funds:
+
+
+          The General Fund is the Village’s primary operating fund.              It accounts for all financial
+          resources of the general government, except those required to be accounted for in
+          another fund.
+
+
+          The Tax Increment Financing Fund accounts for the transactions related to the Tax
+          Increment Redevelopment Project Area established by Village ordinances.
+
+
+          The Motor Fuel Tax Fund accounts for the receipts of State motor fuel tax monies
+          and the expenditures thereon related to road maintenance.
+
+
+          The Village reports the following major proprietary funds:
+
+
+          The Water Fund accounts for the provision of water services to the residents of the
+          Village.   All activities necessary to provide such services are accounted for in this
+          fund including, but not limited to, administration, operations, maintenance, financing
+          and related debt service and billing and collection.
+
+
+          The Sewer Fund accounts for the provision of sewer services to the residents of the
+          Village.   All activities necessary to provide such services are accounted for in this
+          fund including, but not limited to, administration, operations, maintenance, financing
+          and related debt service and billing and collection.
+
+
+
+                                                       17
+                           NOTES TO THE FINANCIAL STATEMENTS
+
+
+
+Note 1.   Summary of Significant Accounting Policies (Continued)
+
+
+          C.   Measurement Focus, Basis of Accounting and Financial Statement Presentation
+               (Continued)
+
+
+          The /nternet Fund accounts for the provision of internet services to the residents of
+          the Village. All activities necessary to provide such services are accounted for in this
+          fund including, but not limited to, administration, operations, maintenance, financing
+          and related debt service and billing and collection.
+
+
+          D.   Cash and Cash Equivalents
+
+
+          Cash and cash equivalents represent cash on hand, cash deposited in checking
+          accounts and certificates of deposits. The certificates of deposit are reported at their
+          cost which approximates their fair value. For purposes of the statement of cash flows,
+          the Village considers all highly liquid investments such as certificates of deposit to be
+          cash equivalents.
+
+
+          E.   Capital Assets
+
+
+          The Village’s modified cash basis of accounting reports capital assets resulting from
+          cash transactions and reports depreciation where appropriate. Capital assets, which
+          include property, plant and equipment, infrastructure assets (e.g. roads, bridges, and
+          similar items), and right-of-use assets created under leasing arrangements are
+          reported in the applicable governmental or business-type activities columns in the
+          government-wide financial statements. In accordance with GASB statement No. 34,
+          the Village has elected to apply the transition provisions for retroactive reporting of
+          infrastructure assets. Under the transition provisions, the Village has no requirement
+          to retroactively report major general infrastructure assets. Under this provision, major
+          new infrastructure is capitalized from May 1, 2004 and forward. Capital assets are
+          recorded at actual cost or estimated historical cost if purchased or constructed.
+
+          Capital assets having a useful life greater than one year are capitalized using the
+          following dollar thresholds: $50,000 for land, $100,000 for buildings and
+          improvements, $5,000 for equipment, $15,000 for vehicles, and $200,000 for roads
+          and bridges.
+
+
+          Right-of-use assets are recorded at the Village’s valuation of their own right to use a
+          leased asset throughout the contract term. Right-of-use assets are valued at the net
+          present value of future payments over the contract term, subject to amortization over
+          the same term.
+
+
+          The costs of normal maintenance and repairs that do not add to the value of the
+          asset or materially extend the assets lives are not capitalized. Major outlays for
+          capital assets and improvements are capitalized as projects are constructed. Interest
+          incurred during the construction phase of capital assets of business-type activities is
+          included as part of the capitalized value of the assets constructed.
+
+
+                                                18
+                          NOTES TO THE FINANCIAL STATEMENTS
+
+Note 1.   Summary of Significant Accounting Policies (Continued)
+
+          E.   Capital Assets (Continued)
+
+
+          When capital assets are disposed, the cost and applicable accumulated depreciation
+          are removed from the respective accounts and the resulting gain or loss is recorded
+          in operations. Capital assets arising from cash transactions are depreciated using
+          the straight line method over the following estimated useful lives:
+
+
+                              Description                             Years
+                              Building and improvements              20-40
+                              Equipment                              3-10
+                             Vehicles                                   5
+                              Infrastructure                           50
+                              Right-of-Use Assets                   3-10 or
+                                                                   lease term
+
+
+          The years of the right-of-use assets are based on the lease term if the lessor holds
+          the title and based on the estimated useful life of the asset if the lessee holds the title.
+
+          In the fund financial statements, capital assets arising from cash transactions
+          acquired for use in governmental fund operations are accounted for as capital outlay
+          expenditures of the governmental fund upon acquisition. Capital assets acquired for
+          use in proprietary fund operations are accounted for the same as in the government-
+          wide statements.
+
+          The Village uses the direct expense method of accounting for planned major
+          maintenance costs associated with property and equipment. Due to the use of the
+          modified cash basis, the costs of such maintenance activities are expensed when paid.
+
+          F.   Fund Equity
+
+
+          During the year ended April 30, 2012, the Village implemented GASB Statement 54
+          “Fund Balance Reporting and Governmental Fund Type Definitions.” This statement
+          provides more clearly defined fund balance categories to make the nature and extent
+          of the constraints placed on a government's fund balance more transparent. The
+          following classifications describe the relative strength of the spending constraints
+          placed on the purposes for which resources can be used:
+
+          Nonspendable fund balance: amounts that are not in spendable form (such as
+          inventory) or are required to be maintained intact. For the fiscal year ended April 30,
+          2024, the Village recorded $1,099,911 of nonspendable fund balance in the General
+          Fund for the long term portion of interfund loans receivable from the Internet Fund.
+
+          Restricted fund balance: amounts constrained to specific purposes by their providers
+          (such as grantors, bondholders, and higher levels of government), through
+          constitutional provisions or enabling legislation.
+
+
+
+                                                 19
+                               NOTES TO THE FINANCIAL STATEMENTS
+
+
+
+Note 1.   Summary of Significant Accounting Policies (Continued)
+
+          F.        Fund Equity (Continued)
+
+
+          Committed fund balance: amounts constrained to specific purposes by a government
+          itself,    using   its   highest   level   of decision-making   authority;   to   be   reported   as
+          committed, amounts cannot be used for any other purpose unless the government
+          takes the same highest level action to remove or change the constraint.
+
+          Assigned fund balance: amounts a government intends to use for a specific purpose;
+          intent can be expressed by the governing body or by an official or body to which the
+          governing body delegates authority.
+
+
+          Unassigned fund balance:              amounts that are available for any purpose; positive
+          amounts are reported only in the General Fund.
+
+          The Village Board establishes (and modifies and rescinds) fund balance
+          commitments by passage of an ordinance or resolution. Assigned fund balance is
+          established through lower level action of the Village Board.
+
+          The Village expends restricted resources first when both restricted and unrestricted
+          resources are available for the same purpose. When unrestricted resources are
+          expended, the Village uses any committed resources first, followed by assigned
+          resources and unassigned resources. In the fund financial statements, governmental
+          funds report reservations of fund balance for amounts that are not available for
+          appropriation or are legally restricted by outside parties for use for a specific purpose.
+          Designations of fund balance represent tentative management plans that are subject
+          to change.
+
+
+          G.        Property Tax Revenue
+
+
+          Property tax revenues are recognized when they are collected
+
+          H. Interfund Transactions
+
+
+          Quasi-external transactions are accounted for as revenues, expenditures or
+          expenses.     Transactions that constitute reimbursements to a fund for
+          expenditures/expenses initially made from it that are properly applicable to another
+          fund are recorded as expenditures/expenses in the fund that is making the
+          reimbursement.
+
+          All  other  interfund   transactions,   except    quasi-external    transactions and
+          reimbursements, are reported as operating transfers. Nonrecurring or non-routine
+          permanent transfers of equity are reported as residual equity transfers.
+
+
+
+
+                                                       20
+                          NOTES TO THE FINANCIAL STATEMENTS
+
+
+
+Note 1.   Summary of Significant Accounting Policies (Continued)
+
+
+          |.   Long-Term Debt
+
+
+          In the government-wide and proprietary financial statements, outstanding debt arising
+          from cash basis transactions is reported as liabilities.
+
+
+          The governmental fund financial statements recognize the proceeds of debt and
+          premiums as other financing sources of the current period.          Issuance costs are
+          reported as expenditures.
+
+
+          J.   Use of Estimates
+
+
+          In preparing financial statements, management is required to make estimates and
+          assumptions that affect the reported amounts of assets and liabilities, the disclosure
+          of contingent assets and liabilities at the date of the financial statements, and the
+          reported amounts of revenues and expenses during the reporting period.          Actual
+          results could differ from those estimates.
+
+
+Note 2.   Revenue Recognition - Property Tax Revenue
+
+
+          Property taxes are collected and remitted to the Village by Sangamon County, Illinois.
+          These property taxes attach as an enforceable lien on property as of January 1. The
+          2023 levy was adopted by the Village board on November 15, 2023 and taxes are
+          due and    payable at that time. All       unpaid taxes levied   November 15 become
+          delinquent September 1 of the following year.
+
+
+          Property tax revenues are recognized when they are collected. Major tax payments
+          are received July through November. Taxes recorded in these financial statements
+          are from the 2022 and prior tax levies.
+
+
+Note 3.   Illinois Municipal Retirement Fund
+
+          IMRF Plan Description
+
+          The Village’s defined benefit pension plan for regular employees provides retirement
+          and disability benefits, post-retirement increases, and death benefits to plan members
+          and beneficiaries. The Village’s plan is managed by the Illinois Municipal Retirement
+          Fund (IMRF), the administrator of a multi-employer public pension fund. A summary
+          of IMRF’s pension benefits is provided in the “Benefits Provided” section below.
+          Details of all benefits are available from IMRF.
+
+
+          Benefit provisions are established by statute and may only be changed by the
+          General Assembly of the State of Illinois. IMRF issues a publicly available Annual
+          Comprehensive Financial Report that includes financial statements, detailed
+          information about the pension plan’s fiduciary net position, and required
+          supplementary information. The report is available for download at www.imrf.org.
+
+
+
+                                                21
+                          NOTES TO THE FINANCIAL STATEMENTS
+
+Note 3.   Illinois Municipal Retirement Fund (Continued)
+
+          Benefits Provided
+
+          IMRF has three benefit plans. The vast majority of IMRF members participate in the
+          Regular Plan (RP). The Sheriffs Law Enforcement Personnel (SLEP) plan is for
+          sheriffs, deputy sheriffs, and selected police chiefs. Counties could adopt the Elected
+          County Official (ECO) plan for officials elected prior to August 8, 2011 (the ECO plan
+          was closed to    new participants after that date).       Village of New Berlin,    Illinois
+          participates in the Regular Plan.
+
+
+          The IMRF benefit plans have two tiers.       Employees hired before January 1, 2011, are
+          eligible for Tier 1 benefits.   Tier 1 employees are vested for pension benefits when
+          they have at least eight years of qualifying service credit. Tier 1 employees who retire
+          at age 55 (at reduced benefits) or after age 60 (at full benefits) with eight years of
+          service are entitled to an annual retirement benefit, payable monthly for life, in an
+          amount   equal to 1-2/3% of the final rate of earnings for the first 15 years of service
+          credit, plus 2% for each year of service credit after 15 years to a maximum of 75% of
+          their final rate of earnings. Final rate of earnings is the highest total earnings during
+          any consecutive 48 months within the last 10 years of service, divided by 48.       Under
+          Tier 1, the   pension is increased by 3% of the original amount on January 1 every
+          year after retirement.
+
+
+          Employees hired on or after January 1, 2011, are eligible for Tier 2 benefits. For
+          Tier 2 employees,        pension benefits vest after ten years of service.   Participating
+          employees who retire at age 62 (at reduced            benefits)   or after age 67   (at full
+          benefits) with ten years of service are entitled to an annual          retirement benefit,
+          payable monthly for life, in an amount equal to 1-2/3% of the final rate of earnings
+          for the first 15 years of service credit, plus 2% for each year of service credit after 15
+          years to a maximum of 75% of their final rate of earnings. Final rate of earnings is
+          the highest total earnings during any 96 consecutive months within the last 10 years
+          of service, divided by 96. Under Tier 2, the pension is increased on January 1 every
+          year after retirement, upon reaching age 67, by the /esser of:
+
+
+             -   3% of the original pension amount, or
+             -   1/2 of the increase in the Consumer Price Index of the original pension
+             amount.
+
+
+          Employees Covered by Benefit Terms
+
+
+          As of December 31, 2023, the Village’s membership consisted of 5 retirees and
+          beneficiaries currently receiving benefits, 2 inactive plan member entitled to but not
+          yet receiving benefits, and 2 active plan members for a total of 9 plan members.
+
+
+
+
+                                                  22
+                            NOTES TO THE FINANCIAL STATEMENTS
+
+Note 3.   Illinois Municipal Retirement Fund (Continued)
+
+
+          Contributions
+
+
+          As set by statute, the Village’s Regular Plan Members are required to contribute
+          4.5% of their annual covered salary. The statute requires employers to contribute
+          the   amount     necessary,   in   addition   to   member   contributions,    to   finance   the
+          retirement coverage of its own employees. The Village’s annual contribution rate for
+          calendar year 2023 was 8.69%. For the fiscal year ended April 30, 2024, the Village
+          contributed $12,862 (of which $6,411 was paid after April 30, 2024) to the plan. The
+          Village   also   contributes for disability benefits,   death   benefits,   and supplemental
+          retirement benefits, all of which are pooled at the IMRF level. Contribution rates for
+          disability and    death   benefits are set by IMRF’s        Board of Trustees, while the
+          supplemental retirement benefits rate is set by statute.
+
+
+          Net Pension Liability
+
+          The Village’s net pension liability was measured as of December 31, 2023. The total
+          pension liability used to calculate the net pension liability was determined by an
+          actuarial valuation as of that date.
+
+
+          Actuarial Assumptions
+
+
+          The following are the methods and assumptions used to determine total pension
+          liability at December 31, 2023:
+
+
+           -    The Actuarial Cost Method used was Entry Age Normal.
+           -    The Asset Valuation Method used was Market Value of Assets.
+           -    The Inflation Rate was assumed to be 2.25%.
+           -    Salary Increases were expected to be 2.85% to 13.75%
+           -    The Investment Rate of Return was assumed to be 7.25%.
+           -    Projected Retirement Age was from the Experience-based Table of Rates,
+                specific to the type of eligibility condition. Last updated for the 2023 valuation
+                pursuant to an experience study of the period 2020 to 2022.
+           -    For non-disabled retirees, the Pub-2010, Amount-Weighted, below-median
+                income, General, Retiree, Male (adjusted 108%) and Female (adjusted 106.4%)
+                tables, and future mortality improvements projected using scale MP-2021.
+           -    For Disabled Retirees, the Pub-2010, Amount-Weighted, below-median
+                income, General, Disabled Retiree, Male and Female (both unadjusted) tables,
+                and future mortality improvements projected using scale MP-2021.
+           -    For Active Members, the Pub-2010, Amount-Weighted, below-median income,
+                General, Employee, Male and Female (both unadjusted) tables, and future
+                mortality improvements projected using scale MP-2021.
+
+
+
+
+                                                  23
+                                  NOTES TO THE FINANCIAL STATEMENTS
+
+Note 3.   Illinois Municipal Retirement Fund (Continued)
+
+            -       The long-term expected          rate of return on pension plan         investments was
+                    determined using a building-block method        in which best-estimate ranges of
+                    expected future real rates of return (expected         returns,    net of pension   plan
+                    investment expense, and inflation) are developed for each major asset class.
+                    These ranges are combined to produce the long-term expected rate of return by
+                    weighting the expected future real rates of return to the target asset allocation
+                    percentage and adding expected inflation.
+
+
+                    The target allocation and best estimates of geometric real rates of return for
+                    each major asset class are summarized in the following table:
+                                                                                  Long-Term
+                                                            Portfolio Target     Expected Real
+                                      Asset Class             Percentage         Rate of Return
+                             Domestic Equity                     34.5%                  5.00%
+                             International Equity                18.0%                  6.35%
+                             Fixed Income                        24.5%                  4.75%
+                             Real Estate                         10.5%                  6.30%
+                             Alternative Investments             11.5%                6.05-8.65%
+                             Cash Equivalents                    1.0%                   3.80%
+                             Total                               100%
+
+
+
+          Single Discount Rate
+
+
+          A Single Discount Rate of 7.25% was used to measure the total pension liability. The
+          projection of cash flow used to determine this Single Discount Rate assumed that the
+          plan members’ contributions will be made at the current contribution rate, and that
+          employer contributions will be made at rates equal to the difference between
+          actuarially determined contribution rates and the member rate. Based on those
+          assumptions, the pension plan’s fiduciary net position was projected to be available to
+          make all projected future benefit payments of current active and inactive employees.
+          Therefore, the long-term expected rate of return on pension plan investments was
+          applied to all periods of projected benefit payments to determine the total pension
+          liability. The Single Discount Rate reflects:
+
+                -    The long-term expected rate of return on pension plan investments (during the
+                     period in which the fiduciary net position is projected to be sufficient to pay
+                     benefits).
+
+
+                -    The tax-exempt municipal bond rate based on an index of 20-year general
+                     obligation bonds with an average AA credit rating (which is published by the
+                     Federal Reserve) as of the measurement date (to the extent that the
+                     contributions for use with the long-term expected rate of return are not met).
+
+          For the purpose of the most recent valuation, the expected rate of return on plan
+          investments is 7.25%, the municipal bond rate is 3.77%, and the resulting single
+          discount rate is 7.25%.
+
+
+                                                       24
+                             NOTES TO THE FINANCIAL STATEMENTS
+
+Note 3.   Illinois Municipal Retirement Fund (Continued)
+
+          Changes in the Net Pension Liability
+
+                                                                         Total
+                                                                        Pension        Plan Fiduciary         Net Pension
+                                                                        Liability       Net Position            Liability
+                                                                           (A)                (B)                      (A) - (B)
+              Balances at December 31, 2022                         $831,851            $     664,541         §$         167,310
+             Changes for the year:
+
+               Service Cost                                                  16,899                                        16,899
+               Interest on the Total Pension Liability                       58,184                                        58,184
+               Changes of Benefit Terms
+               Differences Between Expected and Actual
+                 Experience of the Total Pension Liability                 (28,236)                                      (28,236)
+               Changes of Assumptions                                       (2,922)                                       (2,922)
+               Contributions — Employer                                                        12,275                    (12,275)
+               Contributions - Employees                                                            6,356                 (6,356)
+               Net Investment Income                                                           78,002                    (78,002)
+               Benefit Payments, including Refunds
+                 of Employee Contributions                                 (75,522)           (75,522)                             0
+               Other (Net Transfer)                                                            26,417                    (26,417)
+               Net Changes                                                 (31,597)            47,528                    (79,125)
+             Balances at December 31, 2023                          $      800,254      §$    712,069              $       88,185
+
+
+          Sensitivity of the Net Pension Liability to Changes in the Discount Rate
+
+          The following presents the plan’s net pension liability, calculated using a Single
+          Discount Rate of 7.25%, as well as what the plan's net pension liability would be if it
+          were calculated using a Single Discount Rate that is 1% lower or 1% higher:
+
+                                                                             Current Single                   1%
+                                                    1% Decrease              Discount Rate                  Increase
+                                                         (6.25%)                    (7.25%)                 (8.25%)
+             Total Pension Liability            $           863,162 | $                800,254 | $                 745,641
+             Plan Fiduciary Net Position                    712,069                    712,069                     712,069
+             Net Pension Liability/(Asset) | $                 151,093 | $              88,185 | $                     33,572
+
+
+          Pension Liabilities, Pension Expense, Deferred Outflows of Resources and Deferred
+          Inflows of Resources Related to Pensions
+
+          At December 31, 2023, the Village’s total pension liability was $800,254. The employer's
+          fiduciary net position totaled $712,069, which represents 88.98% of the total pension
+          liability. As a result, the employer's net pension liability (asset) amounts to $88,185. The
+          employer's net pension liability amounts to 62.43% of covered payroll. Pension liabilities
+          have not been recognized in the employer's financial statements due to the use of the
+          modified cash basis of accounting.
+
+
+
+
+                                                          25
+                          NOTES TO THE FINANCIAL STATEMENTS
+
+
+
+Note 3. _ Illinois Municipal Retirement Fund (Continued)
+
+
+          For the year ended April 30, 2024 the employer recognized pension expense of $8,073 as
+         a result of actual cash contributions for the year ended April 30, 2024 under the modified
+         cash basis of accounting. Under generally accepted accounting principles, the employer
+         would have reported total pension expense (income) of $(38,102) as detailed below.
+
+
+
+                       Expense/(Income)
+
+
+                      Service Cost                                           $      16,899
+                      Interest on the Total Pension Liability                       58,184
+                      Current-Period Benefit Changes                                        0
+                      Employee Contributions                                         (6,356)
+                      Projected Earnings on Plan Investments                       (47,075)
+                      Other Changes in Plan Fiduciary Net Position                 (26,417).
+                      Recognition of Outflow (Inflow) of Resources
+                      due to Liabilities                a       _    _|             11,348.
+                      Recognition of Outflow (Inflow) of Resources       |
+                      due to Assets                                      |         (21,989)
+                      Total Pension Expense (Income)                     |$        (38,102)
+
+
+         Pension Liabilities, Pension Expense, Deferred Outflows of Resources and Deferred
+         Inflows of Resources Related to Pensions (continued)
+
+         Under generally accepted accounting principles, the employer would have reported
+         deferred outflows of resources and deferred inflows of resources related to pensions
+         from the following sources at April 30, 2024.
+
+                                                                              Deferred           Deferred
+                  Deferred Amounts Related to Pensions                       Outflows of         Inflows of
+         —_                          _                                       Resources          Resources
+          Deferred Amounts to be Recognized in Pension
+          Expense in Future Periods
+
+            Differences between expected and actual experience | $                 34,237 | $         30,546
+            Net difference between projected and actual earnings                  100,999            68,007
+         ___on pension plan investments
+
+            Changes of assumptions                                                         0)          2,778
+          Total Deferred Amounts to be recognized in pension                      135,236           101,331
+          expense in future periods                        -
+         Employer contributions subsequent to the measurement                       6.411                     0
+         date (December 31, 2023)                                                    '
+         Total Deferred Amounts Related to Pensions                  $            141,647 | $       101,331
+
+
+
+
+                                                  26
+                          NOTES TO THE FINANCIAL STATEMENTS
+
+
+
+Note 3.   Illinois Municipal Retirement Fund (Continued)
+
+
+          Under generally accepted accounting principles, $6,411 would be reported as deferred
+          outflows of resources related to pensions resulting from employer contributions
+          subsequent to the measurement date and would be recognized as a reduction of the
+          net pension liability in the reporting year ended April 30, 2024. Other amounts reported
+          as deferred outflows of resources and           deferred    inflows of resources related to
+          pensions would be recognized in pension expense as follows:
+
+
+                                        Year ended
+                                          April30;    |
+                                           2025            $          3,305
+
+                                           2026                      12,444
+
+                                           2027                      28,517
+
+                                           2028                      (6,168)
+
+                                           2029                ___ (4,193)
+                                           Total      L$             33,905
+
+
+Note 4.   Risk Management
+
+
+          The Village is exposed to various risks of loss related to torts; theft of, damage to,
+          and destruction of assets; errors and omissions; injuries to employees; and natural
+          disasters. The Village has joined the Illinois Municipal League Risk Management
+          Association, a public risk pool operating as a common risk management and
+          insurance program for Illinois municipalities. The program provides for the creation of
+          a self-insurance pool and the purchase of excess insurance with loss coverage for
+          worker's compensation, automobile and general liability, automobile physical damage
+          and property damage. During the year ended April 30, 2024, there were no significant
+          reductions in coverage. Also, there have been no settlement amounts that have
+          exceeded insurance coverage in the past three years.
+
+
+Note 5.   Cash and Cash Equivalents
+
+
+          The Village maintains cash accounts for its various "funds" at one financial institution,
+          which is authorized as a depository by the municipal code.
+
+          Statutes authorize the Village to invest in obligations of the U.S. Treasury agencies
+          and instrumentalities, certificates of deposit at a bank or savings institution and the
+          Illinois Public Treasurers Investments Pool.
+
+
+
+
+                                                27
+                           NOTES TO THE FINANCIAL STATEMENTS
+
+
+
+Note 5.     Cash and Cash Equivalents (Continued)
+
+
+            Custodial credit risk for deposits is the risk that in the event of a bank failure, the
+            Village’s deposits may not be returned or the Village will not be able to recover
+            collateral securities in the possession of an outside party. The Village’s policy
+            requires deposits to be 100% secured by collateral valued at market or par,
+            whichever is lower, less the amount covered by the Federal Deposit Insurance
+            Corporation (FDIC). Deposited funds may be invested in certificates of deposit in
+            institutions with an established record of fiscal health and service, as determined by a
+            rating of C minus or above by independent rating agencies. Collateral agreements
+            must be approved prior to deposit of funds as provided by law. The Village Board
+            approves and designates a list of authorized depository institutions based on
+            evaluation of solicited responses and certifications provided by financial institutions.
+
+           At year-end, the carrying amount of the Village's deposits was $525,458 and the bank
+           balance was $528,619. $363,500 of bank balances were covered by Federal
+           Depository Insurance coverage and $165,119 is listed as having specific pledged
+            collateral.
+
+
+Note 6.     Long-Term Debt
+
+
+            Changes in Long-Term Debt
+
+
+           The following is a summary of changes in long-term debt for the year ended April 30,
+            2024.
+
+
+            Governmental Activities
+
+
+                                   Balance,                                                  Balance,
+                                   Beginning            Proceeds          Decreases          Ending
+    Tractor                    $          35,282 | $                 $         14,985 | $        20,297
+    Dump Truck and
+          Snowplow                             0            69,912              3,032            66,880
+
+
+
+    Total Governmental | $                35,282 | $        69,912   |$        18,017 | $         87,177
+
+            Business-Type Activities
+
+
+                                   Balance,                                                  Balance,
+                                   Beginning            Proceeds          Decreases          Ending
+
+    Sewer IEPA Loan            $       2,811,687 | $       515,676 | $        179,694   |$     3,147,669
+    Tractor                               30,771                               14,949             15,822
+    Total Business-Type
+          Activities           $       2,842,458 | $       515,676 | $        194,643   |$     3,163,491
+
+
+
+                                                   28
+                         NOTES TO THE FINANCIAL STATEMENTS
+
+
+
+Note 6.   Long-Term Debt (continued)
+
+
+          GASB 87 Leases--Lease Purchase Agreements
+
+
+          Tractor
+
+
+          On June 24, 2020, the Village entered into a lease purchase agreement for a tractor
+          with Warren Boynton State Bank in the amount of $145,648. The agreement calls for
+          sixty monthly payments of $2,645 at an interest rate of 3.35%. Payments are to
+          commence July 24, 2020, and continue until June 24, 2025. The installment
+          agreement shall be paid 50% from General Fund, 25% from Water Fund and 25%
+          from the Sewer Fund. The tractor is listed as collateral on the agreement. Future
+          payments are as follows:
+
+
+                          Year
+                         Ended           Principal        Interest         Total
+                       March 31,
+                          2025       $       30,999 | $         741/$        31,740
+                          2026                5,120              21           5,141
+                                     $       36,119 | $         762   |$     36,881
+
+
+
+          Dump Truck and Snowplow
+
+
+          On January 18, 2024, the Village entered into a lease purchase agreement for a
+          dump truck and snowplow with Warren Boynton State Bank in the amount of
+          $69,912. The agreement calls for sixty monthly payments of $1,363 at an interest
+          rate of 6.369%. Payments are to commence February 18, 2024, and continue until
+          January 15, 2029. The installment agreement shall be paid from the General Fund.
+          Future payments are as follows:
+
+                          Year
+                         Ended           Principal        Interest         Total
+                       March 31,
+                          2025       $       12,455 | $       3,901 | $      16,356
+                          2026               13,271           3,085          16,356
+                          2027               14,142           2,214          16,356
+                          2028               15,067           1,289          16,356
+                          2029               11,945             321          12,266
+                                     $       66,880|}$       10,810/$        77,690
+
+
+
+          On the statement of activities, interest expense of $1,942 has been included as a
+          direct function expense of public works.
+
+
+
+
+                                                 29
+                           NOTES TO THE FINANCIAL STATEMENTS
+
+Note 6.   Long-Term Debt (continued)
+
+
+          Illinois Environmental Protection Agency Loan
+
+
+          On April 17, 2020,    the Village entered into a loan agreement of $3,536,400 with the
+          Illinois Environmental Protection Agency for improvements to the existing wastewater
+          treatment plan and replacement of the existing northeast, southeast and southwest
+          sewage lift stations. On February 29, 2024, the loan agreement was increased to
+          $3,872,258.    The loan proceeds have been received as the construction costs were
+          incurred. As of April 30, 2024, the entire amount of the loan proceeds have been
+          received.     In accordance with the Procedures for Issuing Loans from the Water
+          Pollution Control Loan Program, $530,460 of the loan amount was forgiven by the
+          State of Illinois pursuant to principal forgiveness provisions contained in the Loan
+          Rules.
+
+
+          The loan calls for the following payments: four semi-annual payments of $87,420
+          beginning November 14, 2022, through May 14, 2024, one payment of $106,694 on
+          November 14, 2024, and thirty-five semi annual payments of $104,548 beginning
+          May 14, 2025 and continuing through May 14, 2042.                The payments include interest
+          at a rate of 2%. The note matures on May 14, 2042. The outstanding balance at April
+          30, 2024, is $3,147,669.
+
+
+          Future payments are as follows:
+
+
+                          Fiscal Year
+                        Ended April 30,       Principal         Interest             Total
+                             2025         $        73,071 | $       33,623 | $         106,694
+                             2026                 148,342           60,754             209,096
+                             2027                 151,324           57,772             209,096
+                             2028                 154,365           54,731             209,096
+                             2029                 157,468           51,628             209,096
+                             2030                 160,633           48,463             209,096
+                             2031                 163,861           45,234             209,095
+                             2032                 167,154           41,941             209,095
+                             2033                 170,514           38,581             209,095
+                             2034                 173,942           35,153             209,095
+                             2035                 177,438           31,657             209,095
+                             2036                 181,004           28,091             209,095
+                             2037                 184,643           24,452             209,095
+                             2038                 188,354           20,741             209.095
+                             2039                 192,140           16,955             209,095
+                             2040                 196,002           13,093             209,095
+                             2041                 199,941            9,154             209,095
+                             2042                 203,960            5,135             209,095
+                             2043                 103,513            1,035             104,548
+                                          $     3,147,669|$        618,193|$         3,765,862
+
+
+
+
+                                                   30
+                           NOTES TO THE FINANCIAL STATEMENTS
+
+
+
+Note 7.   Restricted Fund Balance/Restricted Net Position
+
+          The   governmental    fund   financial    statements   report restricted   fund   balance for
+          amounts not available for appropriation or legally restricted for specified purposes.
+          The General Fund restricted fund balance includes the following:
+
+
+                                  Fire Protection                $        30,109
+                                  IMRF                                    12,576
+                                  Audit                                   42,627
+                                  Tort                                   172,618
+                                  Police Vehicle                            320
+                                                                 $       258,250
+
+          Fund balance of the Motor Fuel Tax fund in the amount of $135,832 is restricted for
+          taxes received from the State of Illinois required to be spent on the maintenance and
+          construction of Village roads.
+
+
+          Fund balance of the Tax Increment Finance Fund in the amount of $194,753 is
+          restricted for property taxes required to be spent on improvements within the T.1.F.
+          District.
+
+
+          The net position in the statement of net position is also restricted for each of the
+          purposes detailed above.
+
+
+Note 8.   Tort Transactions
+
+
+          The Village collects liability property taxes and expends these funds in the General
+          Fund. The tort transactions are as follows:
+
+
+                      Tort Receipts
+                           Property Taxes                            $     10,810
+
+                      Tort Expenditures
+                           Insurance                                       15,964
+                                                         ?                   575
+                           Unemployment Compensation
+
+                                Total Expenditures                         16,539
+
+
+                      Receipts Over (Under) Expenditures                   (5,729)
+                      Restricted Balance, May 1, 2023                     178,347
+                      Restricted Balance, April 30, 2024             $    172,618
+
+
+
+
+                                                    31
+                              NOTES TO THE FINANCIAL STATEMENTS
+
+Note 9.      Special Tax Allocation Fund
+
+
+             On August 19, 1998, the Village of New Berlin, Illinois adopted a Redevelopment
+             Plan and Projects; designated a Redevelopment Project Area; and adopted Tax
+             Increment Financing for the New Berlin Tax Increment Financing District aimed at
+             financing, through incremental property taxes, the public improvements to revitalize
+             and develop a designated Redevelopment Project area in the Village. The Tax
+             Increment Redevelopment Plan was originally scheduled to terminate after twenty
+             three years, December 31, 2022. The Village sought and received an extension of
+             the Tax Increment Financing District from twenty-three years to thirty five years. On
+             June 26, 2020, the Governor of the State of Illinois signed SB2052 approving this
+             legislative extension of the New Berlin TIF District. The Village accounts for the
+             special tax allocation fund as a special revenue fund.
+
+             In connection with the redevelopment plan, the Village has determined that it does
+             not wish to negatively impact the real estate tax base of the School District by the
+             creation of the TIF District. Therefore, the Village and the Board of Education of New
+             Berlin Unit District No. 16 entered into an intergovernmental agreement.             In
+             accordance with the agreement, the special tax allocation fund shall reimburse the
+             school district 22.26% of TIF increments received.
+
+Note 10.     Legal Debt Margin
+
+
+                       Equalized Assessed Valuation, 2023 Tax Year_|     $   21,237,575
+
+                       Statutory Debt Limitation
+                        (8.625% of Equalized Assessed Valuation)         $    1,834,741
+                       General Obligation Debt Outstanding                       87,177
+                       Legal Debt Margin                                 $    1,744,564
+
+
+
+Note   11.   Compensated Absences
+
+             Compensated absences are not accrued and recorded in the government-wide or
+             proprietary financial statements due to the Village using the modified cash basis of
+             accounting. However, the Village is liable to pay accrued vacation and compensatory
+             time to employees upon retirement or discontinued services. At April 30, 2024
+             accrued vacation and compensatory time is estimated to be less than $10,000
+
+Note 12.     Interfund Balances
+
+             Generally, outstanding balances between funds reported as “due to/from other funds”
+             include outstanding charges by one fund to another for services or goods, subsidy
+             commitments outstanding at year-end, and other miscellaneous receivables/payables
+             between funds. Activity between funds that is representative of lending/borrowing
+             arrangements outstanding at the end of the fiscal year are described as “due to/from
+             other funds” (i.e., the current portion of interfund loans) or advances to/from other
+             funds” (i.e. the non-current portion of interfund loans).
+
+
+                                                     32
+                           NOTES TO THE FINANCIAL STATEMENTS
+
+Note 12.   Interfund Balances (continued)
+
+           Any residual balances outstanding between the governmental activities and business—
+           type activities are reported in the government wide financial statements as “internal
+           balances’.
+
+
+           Interfund Loans
+
+
+           During the year ended April 30, 2023, the General Fund loaned the Internet Fund
+           $1,222,123 and the Sewer Fund loaned the Internet Fund $824,335. During the year
+           ended April 30, 2024, the Water Fund loaned the Internet Fund $107,925. The
+           purpose of each interfund loan was to fund the internet project. The loans will be paid
+           back over a 10 year period at 0% interest. Payments are expected to commence
+           during the fiscal year ended April 30, 2025. Payments will vary based on the cash
+           available in the Internet Fund. At April 30, 2024, the Internet Fund owes the General
+           Fund $1,222,123, the Sewer fund $824,335 and the Water Fund $107,925. Based
+           on the intent of the Village, one tenth of each loan has been shown as current and
+           the balance is shown as long term. The short term and long term portions of the loan
+           from General Fund have been recorded at $122,212 and $1,099,911, respectively.
+           The short term and long term portions of the loan from Sewer Fund have been
+           recorded at $82,433 and $741,902, respectively. The short term and long term
+           portions of the loan from Water Fund have been recorded at $10,793 and $97,132,
+           respectively.
+
+
+           As of April 30, 2024, the General Fund owes the MFT Fund $67,016 and the Water
+           Fund $15,491 for General Fund operating expenditures that were paid by the MFT
+           Fund and Water Fund.
+
+
+           As of April 30, 2024, the Sewer Fund owes the Water Fund $20,781 for Sewer Fund
+           operating expenditures that were paid by the Water Fund.
+
+Note 13.   Permanent Transfers
+
+           Transfers among funds reported within the same activities column are eliminated
+           from that column in the government-wide statement of activities.
+
+           General Fund recorded a transfer of $814 to the TIF Fund. This was the result of
+           interest received on grant funds that were to be expended on the park project.
+
+           Major Funds:
+              General Fund transferred to TIF Fund             $814
+
+Note 14. Other Post-Employment Benefits
+
+           The Village does not participate in any post-employment benefit plans other than
+           pensions.
+
+
+
+
+                                                33
+                           NOTES TO THE FINANCIAL STATEMENTS
+
+Note 15.    Commitments and Contingencies
+
+
+           During the year ended April 30, 2024, the Village received refunds in the amount of
+           $84,170 from the United States Treasury. Per notices from the Department of the
+           Treasury, the refunds were the result of overpayments on 941 payroll taxes. The
+           refund of taxes amounted to $83,060 and interest on the refunds totaled $1,110. As
+           of the date of this report, the Village is reviewing whether the overpayments are
+           actually appropriate and therefore, due to the Village or whether these refunds need
+           to be repaid to the Department of the Treasury. Depending on the results of this
+            review, there is a potential that all or some of the refunds may need to be returned to
+           the Department of the Treasury.     If this is the case, there is a potential that interest
+            and penalties could be assessed to the Village.      In these financial statements, the
+            refunds are shown as other income in the General Fund and other income in the
+            Governmental Activities.
+
+
+           As of April 30, 2024, the Village has an outstanding balance of approximately
+           $778,000 due to a vendor relating to internet installation and maintenance on the
+           internet system. This liability is not reflected in these financial statements due to the
+           Village being on the modified cash basis of accounting.
+
+
+Note 16.    Subsequent Events
+
+           Events that occur after the statement of net position date, but before the financial
+           statements were available to be issued must be evaluated for recognition or disclosure.
+           The effects of subsequent events that provide evidence about conditions that existed at
+           the statement of net position date are recognized in the accompanying financial
+           statements. Subsequent events which provide evidence about conditions that existed
+           after the statement of net position date require disclosure in the accompanying notes.
+           Management evaluated the activity of the Village through November 20, 2024, the date
+           which the financial statements were available to be issued, and concluded that no
+           subsequent events have occurred that would require recognition in the financial
+           statements or disclosure in the notes to the financial statements.
+
+Note 17.    Recently Issued and Adopted Accounting Standards
+
+           During the year ending April 30, 2024, the Village implemented GASB Statements No.
+           94, Public-Private and Public-Public Partnerships and Availability Payment
+           Arrangements, and No. 99, Omnibus 2022. The adoption of these pronouncements
+           did not have a material effect on the financial statements for the year ending April 30,
+           2024.
+
+
+           During the year ended April 30, 2024, GASB Statement No. 96, Subscription-Based
+           Information Technology Arrangements became effective.      The Village did not
+           implement this standard due to the Village using the modified cash basis of
+           accounting.
+
+
+
+
+                                                 34
+                          NOTES TO THE FINANCIAL STATEMENTS
+
+
+
+
+Note 17.   Recently Issued and Adopted Accounting Standards (continued)
+
+           The Governmental Accounting Standards Board (GASB) has approved the following:
+
+           Statement No. 100, Accounting Changes and Error Corrections
+           Statement No. 101, Compensated Absences
+           Statement No. 102, Certain Risk Disclosures
+           Statement No. 103, Financial Reporting Model Improvements
+
+           When they become effective, application of these standards may restate portions of
+           these financial statements.
+
+
+
+
+                                             35
+                                    VILLAGE OF NEW BERLIN, ILLINOIS
+                               NOTES TO THE FINANCIAL STATEMENTS
+                                                April 30, 2024
+
+
+
+
+Note 19.      Capital Assets
+
+
+Capital asset activity resulting from modified cash basis transactions for the year ended
+    April 30, 2024 is as follows:
+
+
+Governmental Activities
+                                                 Beginning                                        Ending
+                                                  Balance          Increases   Decreases         Balance
+Capital assets, not depreciated
+    Land                                    $       89,202    §$                            $      89,202
+    Construction in Progress                              0                                                0
+
+
+           Total capital assets not being
+             depreciated                            89,202                 0          0            89,202
+
+
+Capital assets being depreciated
+    Infrastructure                               1,778,733          140,000                      1,918,733
+    Equipment                                     313,776            25,652                       339,428
+    Vehicles                                      272,916                                         272,916
+    Right-of-use Assets                            72,824            69,736                       142,560
+
+
+           Total capital assets being
+            depreciated                         2,438,249           235,388           )          2,673,637
+
+
+Less accumulated depreciation/
+  amortization for:
+    Infrastructure                                 105,112           71,241                       176,353
+    Equipment                                     222,719            19,066                       241,785
+    Vehicles                                      231,076            10,042                       241,118
+    Right-of-use Assets                             20,633           10,408                        31,041
+
+
+           Total accumulated
+            depreciation                          579,540     $     110,757           e)          690,297
+
+              Governmental Activities
+               capital assets, net          $_ 1,947,911                                    $_   2,072,542
+
+
+
+
+                                                     36
+                                    VILLAGE OF NEW BERLIN, ILLINOIS
+                               NOTES TO THE FINANCIAL STATEMENTS
+                                                April 30, 2024
+
+
+
+
+Note 19.     Capital Assets (Continued)
+
+
+Capital asset activity resulting from modified cash basis transactions for the year ended
+    April 30, 2024 is as follows:
+
+
+Business - Type Activities
+                                                Beginning                                         Ending
+                                                 Balance         Increases       Decreases       Balance
+
+Capital assets, not depreciated
+    Land                                    $      68,357   $                $               $     68,357
+    Construction in Progress                    3,398,645                        3,398,645              0
+
+
+           Total capital assets not being
+             depreciated                        3,467,002                0       3,398,645         68,357
+
+Capital assets being depreciated
+    Buildings and improvements                  5,292,011        4,083,657                       9,375,668
+    Equipment                                      70,845                                           70,845
+    Vehicles                                       73,398                                          73,398
+    Right-of-use Assets                            72,824                                          72,824
+
+           Total capital assets being
+            depreciated                         5,509,078        4,083,657               0       9,592,735
+
+Less accumulated depreciation/
+ amortization for:
+    Buildings and improvements                  2,355,008         158,235                        2,513,243
+    Equipment                                      44,323           4,660                           48,983
+    Vehicles                                       73,399                                          73,399
+    Right-of-use Assets                            21,240            7,282                         28,522
+
+           Total accumulated
+            depreciation                        2,493,970   $     170,177 _ $            0       2,664,147
+
+             Business-Type Activities
+              capital assets, net           $   6,482,110                                    $   6,996,945
+
+
+
+
+                                                     37
+                             VILLAGE OF NEW BERLIN, ILLINOIS
+                          NOTES TO THE FINANCIAL STATEMENTS
+                                             April 30, 2024
+
+
+Note 19.   Capital Assets (Continued)
+
+
+           Depreciation/Amortization Expense:
+
+           Depreciation and amortization expense were charged to functions of the primary
+           government as follows:
+
+
+                           Governmental Activities
+                                  General Government          $   28,956
+                                  Public Safety                     1,026
+                                  Public Works                    40,633
+                                  Culture and Recreation          40,142
+                                                              $110,757
+
+
+
+                           Business-type Activities
+                                  Water                       $   26,966
+                                  Sewer                           54,096
+                                  Internet                        89,115
+                                                              $170,177
+
+           Construction in Progress
+
+
+           Business-type activities
+
+                Construction in progress consisted of expenses related to the Wastewater
+                System Improvement project. The total cost of this project was primarily financed
+                by an Illinois Environmental Protection Agency Water Revolving Fund loan. The
+                Village had been approved for a loan up to $3,872,258. The balance of the project
+                was paid with Village funds. The project was completed in the fiscal year ended
+                April 30, 2024.
+
+
+
+
+                                                  38
+                            VILLAGE OF NEW BERLIN, ILLINOIS
+
+                                         GENERAL FUND
+     SCHEDULE OF REVENUE, EXPENDITURES AND CHANGES IN FUND BALANCE -
+                        BUDGET AND ACTUAL - MODIFIED CASH BASIS
+
+                                   Year Ended April 30, 2024
+
+                                                                                         Variance With
+                                                                                         Final Budget
+                                          Original         Final                           Positive
+                                           Budget         Budget          Actual          (Negative)
+REVENUE
+ Property Taxes                      $    168,300    $    168,300    $    125,329    $        (42,971)
+ Intergovernmental:
+   State Income Tax                       220,000         220,000         226,089               6,089
+   Replacement Tax                          27,500         27,500          11,856             (15,644)
+   Sales Tax                              132,000         132,000         127,675              (4,325)
+    Use Tax                                57,200          57,200          52,751              (4,449)
+    Excise Tax                              4,950           4,950           2,096              (2,854)
+   Video Gaming Tax                        55,000          55,000          43,089             (11,911)
+   Cannabis Use Tax                         4,400           4,400           2,143              (2,257)
+   State Grants                           275,000         275,000         150,000            (125,000)
+ Licenses and Permits                      27,088          27,088          22,847              (4,241)
+ Fines and Penalties                          264             264           1,316               1,052
+ Interest                                     880             880             598                (282)
+ Other                                    440,880         440,880          86,533            (354,347)
+
+   Total Revenue                         1,413,462       1,413,462        852,322            (661,140)
+
+EXPENDITURES
+ Current:
+   General Control and
+      Administration                       179,980         355,606        265,097              90,509
+    Public Safety                          113,614         119,588         98,987              20,601
+    Public Works                         1,031,871       1,077,764        593,133            484,631
+   Culture and Recreation                    3,300           3,300            750               2,550
+ Capital Outlay                             51,590          56,892         95,960             (39,068)
+ Debt Service                               52,949          52,949         19,959              32,990
+
+   Total Expenditures                $ 1,433,304 $ 1,666,099             1,073,886 $          §92,213
+
+ Excess (Deficiency of Revenues)
+   Over Expenditures                                                      221,564)
+
+OTHER FINANCING SOURCES (USES)
+ Proceeds From Long-term Debt                                              69,912
+ Interfund Transfers Paid                                                    (814)
+
+   Total Other Financing Sources (Uses)                                    69,098
+
+ Net Change in Fund Balance                                              (152,466)
+
+FUND BALANCE, BEGINNING                                                  1,301,953
+FUND BALANCE, ENDING                                                 $_ 1,149,487
+
+                                               39
+                                VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+                                            GENERAL FUND
+                    SCHEDULE OF EXPENDITURES - BUDGET AND ACTUAL -
+                                     MODIFIED CASH BASIS
+
+
+                                    Year Ended April 30, 2024
+
+
+
+                                                                                    Variance With
+                                                                                    Final Budget
+                                             Original        Final                    Positive
+                                              Budget        Budget      Actual       (Negative)
+Current:
+  General Control and Administration:
+      Salaries                          $      69,564   $    87,202 $    87,203 $              (1)
+      Payroll Taxes                             5,885         67417       6,487              230
+      Employee Benefits                        20,931        20,931      14,598            6,333
+      Repairs and Maintenance                  13,640        13,640       4,336            9,304
+      Professional Services                    36,630        43,126      30,962           12,164
+      Office Expense                           11,550        15,724       7,030            8,694
+      Telephone and Utilities                  12,210        12,210       9,144            3,066
+      Insurance                                 6,380         6,380       4,422            1,958
+      Rent                                        660           660         625               35
+      Miscellaneous                             2,530       149,016     100,290           48,726
+
+  Total General Control and
+    Administration                           179,980        355,606     265,097           90,509
+
+  Public Safety:
+      Animal Control                              440          440          263              177
+      Police Department:
+         Salaries                              83,172        83,172      69,839           13,333
+        Payroll Taxes                           6,572         6,572       5,509            1,063
+        Training                                  165           735         735                0
+        Repairs and Maintenance                 3,300         4,721       4,285              436
+        Office Expense                          1,210         1,210         183            1,027
+        Telephone                               1,925         1,925       1,833               92
+        Insurance                               6,270         6,270       4,665            1,605
+        Operating Supplies                        550           550         228              322
+        Automotive Fuel/Oil                     4,840         4,840       4,167              673
+         Rent                                   3,300         5,408       5,408                10)
+         Miscellaneous                          1,870         3,745       1,872            1,873
+
+  Total Public Safety                        113,614        119,588      98,987           20,601
+
+
+
+
+                                                  40
+                                VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+                                           GENERAL FUND
+                   SCHEDULE OF EXPENDITURES - BUDGET AND ACTUAL -
+                                     MODIFIED CASH BASIS
+                                             (Continued)
+
+
+                                    Year Ended April 30, 2024
+
+
+                                                                                      Variance With
+                                                                                      Final Budget
+                                            Original         Final                      Positive
+                                             Budget         Budget       Actual        (Negative)
+  Public Works
+       Salaries                        $    515,607 $       515,607 $    113,267 $        402,340
+       Payroll Taxes                           4,284           8,815       8,816                (1)
+       Employee Benefits                      32,655         32,655       16,205            16,450
+       Repairs and Maintenance              424,380         449,081      400,115            48,966
+       Professional Services                                  7,952                          7,952
+       Telephone                                 990            990          700               290
+       Street Lighting                        17,050         17,050       16,181               869
+       Insurance                               9,460          9,460        6,877             2,583
+       Automotive Fuel/Oil                    13,200         13,200        9,490             3,710
+       Rent                                    7,700          7,700        3,454             4,246
+      Miscellaneous                            6,545         15,254       18,028            (2,774)
+
+  Total Street Department                  1,031,871       1,077,764     593,133          484.631
+
+  Culture and Recreation
+      Utilities                                  330            330          232                98
+       Liability Insurance                       110            110                            110
+       Repairs and Maintenance                 1,540           1,540                         1,540
+       Supplies                                1,320           1,320         518              802
+
+  Total Culture and Recreation                 3,300          3,300          750             2,550
+
+         Total Current                     1,328,765       1,556,258     957,967          598,291
+
+Capital Outlay:
+  General Control and Administration         24,750          24,750          572            24,178
+  Public Safety:
+    Police Department                         2,200           2,200                          2,200
+  Street Department                          24,640          24,640       95,388           (70,748)
+  Culture and Recreation                                      5,302                          5,302
+
+         Total Capital Outlay                51,590          56,892       95,960           (39,068)
+
+Debt Service                                 52,949          52,949       19,959            32,990
+
+Total General Fund Expenditures        $ 1,433,304 $ 1,666,099 $        1,073,886 $       592,213
+
+
+                                                 a
+                               VILLAGE OF NEW BERLIN, ILLINOIS
+
+                                     T.LF. DISTRICT FUND
+     SCHEDULE OF REVENUE, EXPENDITURES AND CHANGES IN FUND BALANCE -
+                          BUDGET AND ACTUAL - MODIFIED CASH BASIS
+
+                                   Year Ended April 30, 2024
+
+
+
+                                                                                         Variance With
+                                                                                         Final Budget
+                                          Original            Final                        Positive
+                                           Budget            Budget        Actual         (Negative)
+REVENUE
+ Property Taxes                        $ 412,500       $     412,500   $   400,425   $        (12,075)
+ Interest                                                                      436               436
+
+
+   Total Revenue                          412,500            412,500       400,861            (11,639)
+
+EXPENDITURES
+ Current:
+   General Control and
+     Administration:
+       Professional Fees                   19,588             19,588        12,663              6,925
+        Street Repair and
+            Maintenance                            0               0                                   0
+        Village Property Repair
+          and Maintenance                                                                              0
+        Parks Repair and
+            Maintenance                    35,400             35,400           625             34,775
+        Sidewalks Repair and
+            Maintenance                     5,900              5,900                            5,900
+        Payments to School
+            District                       56,640             56,640        45,359             11,281
+        Miscellaneous                     242,549            251,238        57,802            193,436
+ Capital Outlay                                              149,068       140,000              9,068
+
+   Total Expenditures                  $ 360,077       $__   517,834       256,449 $         261,385
+
+ Excess (Deficiency of Revenues)
+   Over Expenditures                                                       144,412
+
+OTHER FINANCING SOURCES (USES)
+ Interfund Transfers Received                                                  814
+
+
+   Total Other Financing Sources (Uses)                                        814
+
+
+ Net Change in Fund Balance                                                145,226
+
+
+FUND BALANCE, BEGINNING                                                     49,527
+
+
+FUND BALANCE, ENDING                                                   $   194,753
+
+
+
+                                              42
+                               VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+                                   MOTOR FUEL TAX FUND
+      SCHEDULE OF REVENUE, EXPENDITURES AND CHANGES IN FUND BALANCE -
+                          BUDGET AND ACTUAL - MODIFIED CASH BASIS
+
+
+                                   Year Ended April 30, 2024
+
+
+
+                                                                                        Variance With
+                                                                                        Final Budget
+                                         Original        Final                            Positive
+                                          Budget        Budget        Actual             (Negative)
+REVENUE
+ Intergovernmental
+   Motor Fuel Tax                    $     91,300   $    91,300   $    60,593      $         (30,707)
+ Interest                                                                 107                    107
+
+   Total Revenue                           91,300        91,300        60,700                (30,600)
+
+EXPENDITURES
+ Current:
+     Public Works
+        Engineering Services                5,900         5,900                0               5,900
+        Street Repair and
+            Maintenance                   118,000       118,000        57,777                 60,223
+
+   Total Expenditures                $    123,900   $   123,900        STITT       _S         66,123
+
+ Net Change in Fund Balances                                            2,923
+
+FUND BALANCE, BEGINNING                                               132,909
+
+FUND BALANCE, ENDING                                              $135,832
+
+
+
+
+                                              43
+                                                                                         VILLAGE OF NEW BERLIN, ILLINOIS
+                                                           MULTIYEAR SCHEDULE OF CHANGES IN NET PENSION LIABILITY AND RELATED RATIOS
+                                                                              ILLINOIS MUNICIPAL RETIREMENT FUND - REGULAR PLAN
+
+
+                                                                           LAST 10 CALENDAR YEARS (to be built prospectively from 2015)
+
+
+Calendar Year Ending December 31,                                      2023            2022           2021             2020             2019             2018            2017            2016       2015          2014
+
+Total Pension Liability
+   Service Cost                                                 S$      16899 $         14485 $        14149            12,023 $         11,633           10,184         13,931 $        16,171     16,320 $
+   Interest on the Total Pension Liability                             58,184          54,695          57,103           57,586           71,833           66,116         68,422          62,067     61,163
+   Benefit Changes
+   Difference Between Expected and Actual Experience                   (28,236)        48,707         (14,649)           11,944        (218,888)          75,068          (6,807)     69,303    (24,479)
+   Assumption Changes                                                   (2.922)           =               :              (1,514)            -             23,097         (27,019)    (20,947)     3,589
+   Benefit Payments and Refunds                                        (75.522)       (66.427)       (113,532)          (61.983)        (60.589)         (71.289)        (83,521) __ (47.961) _ (31,076)
+   Net Change in Total Pension Liability                               (31,597)        51,460         (66,928)           78,056        (196,011)         103,176         (34,994)     78,633     25,517
+
+   Total Pension Liability - Beginning                                 831,851        780,391         837,320          819,264         1,015,275         912,099        947,093         868,460    842,943
+   Total Pension Liability - Ending (a)                          $__   800,254    $   831,851    $    780,391          837,320     $    819,264        7,015,275        912,099    $    947,093    868,460    $
+
+
+
+
+Plan Fiduciary Net Position
+   Employer Contributions                                        S$     12275 $         23,708 $       26,594           24,152 $          20,096           21.278        46,929 $        22,922      24,732 $
+   Employee Contributions                                                6,356           9,467          7.786            6,363             5,738            5,587          5,052          6.317       6,116
+    Pension Pian Net Investment Income                                  78,002        (111,638)       132,553          100,912           158,838          (56.512)      130,990          40,944       3,324
+    Benefit Payments and Refunds                                       (75,522)        (66,427)      (113,532)         (61,983)          (60,589)         (71,289)      (83,521)        (47,961)    (31,076)
+   Other                                                                26.417          21,605        (16.133)          13,006          (221,896)          87.416         (7,773)        23,495       5.450
+    Net Change in Plan Fiduciary Net Position                           47,528        (123,285)        37,268           82,450           (97,813)         (13,519)       61,677          45,717       5,546
+
+    Plan Fiduciary Net Position - Beginning                            664,541        787,826         750,558          668,108          765,921          779,440        717,763         672,046    666,500
+    Plan Fiduciary Net Position - Ending (b)                     $712,069         $   664,541    $    787.826          750,558     $    668,108          765,921        779,440    $_   717,763    672.046    $
+
+
+    Net Pension Liability/(Asset) - Ending (a) - (b)             S__    88.185 $      167,310 $         (7.435)         86.762 $         151,156         249,354        132,659 $_      229.330    196.414 $
+
+Plan Fiduciary Net Position as a Percentage of Total
+Pension Liability                                                       88.98%         79.89%         100.95%           89.64%            81.55%          75.44%         85.46%          75.79%     77.38%
+
+Covered Valuation Payroll                                        S$    141,252    $   240,372    $    173.018          141,403     $     127,506         124,151        112,261    $    140,372    135,910    $
+
+
+Net Pension Liability as a Percentage of Covered
+Valuation Payroll                                                       62.43%         79.53%           -4.30%          61.36%           118.55%         200.85%        118.17%         163.37% += 144. 52%
+
+
+
+
+Notes to Schedule:
+This schedule is presented to illustrate the requirements to show information for 10 years. However, until a full 10-year trend is compiled, information is presented for those years for
+which information is available.
+
+
+
+
+                                                                                                             44
+                                       VILLAGE OF NEW BERLIN, ILLINOIS
+                                  MULTIYEAR SCHEDULE OF CONTRIBUTIONS
+                       ILLINOIS MUNICIPAL RETIREMENT FUND - REGULAR PLAN
+
+
+                      LAST 10 CALENDAR YEARS (To be built prospectively from 2015)
+
+
+
+Calendar Year       Actuarially                       Contribution             Covered        Actual Contribution
+     Ending        Determined            Actual       Deficiency               Valuation          as a % of
+December 31,       Contribution        Contribution    (Excess)                 Payroll    Covered Valuation Payroll
+
+
+                       21,732              21,732
+
+
+
+
+                                                               onaBoltao0os0
+     2015                          $                                             135,910            15.99%
+     2016              22,923              22,923                                140,372            16.33%
+     2017               16,929             16,929                                112,261           15.08%
+     2018              21,279              21,279                                124,151            17.14%
+     2019              20,095              20,095                                127,506            15.76%
+     2020              24,152              24,152                                141,403            17.08%
+     2021              26,593              26,594                                173,018           15.37%
+     2022              23,709              23,708                               210,372            11.27%
+     2023               12,275             12,275                                141,252            8.69%
+
+
+
+
+ *   Estimated based on contribution rate of 8.69% and covered valuation payroll of $141,252.
+
+
+
+
+                                                        45
+                             VILLAGE OF NEW BERLIN, ILLINOIS
+                             NOTES TO OTHER INFORMATION
+
+Note 1   Summary of Actuarial Methods and Assumptions Used in the Calculation of the 2023
+         Contribution Rate — Illinois Municipal Retirement Fund (Unaudited)
+
+         Valuation Date: Actuarially determined contribution rates are calculated as of December
+         31 each year, which is 12 months prior to the beginning of the calendar year in which
+         contributions are reported.
+
+         Methods and Assumptions Used to Determine 2023 Contribution Rates:
+
+         Actuarial Cost Method:             Aggregate entry age = normal
+
+         Amortization Method:               Level percentage of payroll, closed
+         Remaining Amortization Period:     Non-Taxing Bodies: 10-year rolling period.
+                                            Taxing Bodies (Regular, SLEP, and ECO groups): 20-
+                                            year closed period.
+                                            Early Retirement Incentive Plan Liabilities: a period up
+                                            to 10 years selected by the Employer upon adoption of
+                                            ERI.
+                                            SLEP supplemental liabilities attributable to Public Act
+                                            94-712 were financed over 15 years for most employers
+                                            (five employers were financed over 16 years; one
+                                            employer was financed over 17 years; two employers
+                                            were financed over 18 years; one employer was
+                                            financed over 21 years; three employers were financed
+                                            over 24 years; four employers were financed over 25
+                                            years and one employer was financed over 26 years)
+         Asset Valuation Method:            5-year smoothed market; 20% corridor
+
+         Wage Growth:                       2.75%
+
+         Price Inflation                    2.25%
+
+         Salary Increases:                  2.75% to 13.75%, including inflation
+
+         Investment Rate of Return:         7.25%
+
+         Retirement Age:                    Experience-based table of rates that are specific to the
+                                            type of eligibility condition; last updated for the 2020
+                                            valuation pursuant to an experience study of the period
+                                            2017-2019.
+         Mortality:                         For non-disabled retirees, the Pub-2010, Amount-
+                                            Weighted, below-median income, General, Retiree,
+                                            Male (adjusted 106%) and Female (adjusted 105%)
+                                            tables, and future mortality improvements projected
+                                            using scale MP-2020. For disabled retirees, the Pub-
+                                            2010, Amount-Weighted,        below-median    income,
+                                            General, Disabled Retiree, Male and Female (both
+                                            unadjusted) tables, and future mortality improvements
+                                            projected using scale MP-2020. For active members,
+                                            the   Pub-2010,    Amount-Weighted,      below-median
+                                            income, General, Employee, Male and Female (both
+                                            unadjusted) tables, and future mortality improvements
+                                            projected using scale MP-2020
+
+         Other Information:
+         There were no benefit changes during the year
+
+  * Based on Valuation Assumptions used in the December 31, 2021 actuarial valuation.
+                                             46
+                                 Village of New Berlin, Illinois
+                                     Notes to Other Information
+
+
+Note 2.   Budget Information
+
+
+          The   reported   budgets    have   been
+                                                obtained from      the   Village’s   appropriations
+          ordinance. The total appropriation was $4,056,224.
+
+
+          The Village submits to the Board a proposed operating budget for the fiscal year.
+          After being presented at a public hearing the budget is adopted through passage of
+          a resolution.
+
+
+          For each fund total expenditures may not legally exceed the budgeted expenditures.
+          The budget lapses at the end of each fiscal year. The budget reflects the modified
+          cash basis of accounting.   The budget was adopted on July 19, 2023, and a
+          supplemental appropriation ordinance was adopted on May 15, 2024.
+
+
+
+
+                                               47
+                             VILLAGE OF NEW BERLIN, ILLINOIS
+
+
+             SCHEDULE OF EQUALIZED ASSESSED VALUATIONS, TAX LEVIES,
+                           RATES, EXTENSIONS AND COLLECTIONS
+                                          April 30, 2024
+
+
+                                                                       Year of Levy
+                             MAX RATE                 2023                 2022               2021
+
+
+EQUALIZED ASSESSED VALUATION                 $ _ 21,237,575        $   _ 19,837,324     $   18,896,152
+
+
+TAX LEVIES
+ General                                     $         49,593 $             47,240 $           45,515
+ Police Protection                                     14,877               14,172             13,655
+ IMRF                                                  17,490               18,762             11,374
+ Audit                                                  3,248                 1,000             4,034
+ Liability                                             10,838               10,838             17,263
+ Social Security                                       15,785               14,514               8,927
+ Fire Protection                                               0                 0                   688
+ Levy Recap                                                  178               382                   436
+    Total Tax Levies                        $         112,009 $            106,908 $          101,892
+
+TAX RATES
+ General                         0.4375                0.2335               0.2381             0.2409
+ Police Protection               0.6000                0.0701               0.0714             0.0723
+ IMRF                        As Needed                 0.0824               0.0946             0.0602
+ Audit                       As Needed                 0.0153               0.0050             0.0213
+ Liability                   As Needed                 0.0510               0.0546             0.0914
+ Social Security             As Needed                 0.0743               0.0732             0.0472
+ Fire Protection               0.6000                  0.0000               0.0000             0.0036
+ Levy Recap                                            0.0008               0.0019             0.0023
+    Total Tax Rates                                    0.5274               0.5388             0.5392
+
+TAX EXTENSIONS
+ General                                    $          49,590 $             47,233 $           45,521
+ Police Protection                                     14,888               14,164             13,662
+ IMRF                                                  17,500               18,766             11,375
+ Audit                                                  3,249                  992              4,025
+ Liability                                             10,831               10,831             17,271
+ Social Security                                       15,779               14,521              8,919
+ Fire Protection                                              0                   0                  680
+ Levy Recap                                               170                  377                435
+   Total Tax Extensions                     $         112,007 $            106,884 $          101,888
+
+TAX COLLECTIONS
+ General                                                           $        47,515 $           45,803
+ Police Protection                                                          14,136             13,616
+ IMRF                                                                       18,729             11,338
+ Audit                                                                         990              4,011
+ Liability                                                                  10,810             17,213
+ Social Security                                                            14,492              8,889
+ Road and Bridge                                                            18,657             18,023
+ Fire Protection                                                                  ie)                678
+   Subtotal                                                                125,329            119,571
+ TIF                                                                       400,425            374,505
+   Total Tax Collections                                           $       525,754 $          494,076
+
+
+                                                 48
+               ZUMBAHLEN, EYTH, SURRATT, FOOTE & FLYNN, LTD
+                                   Certified Public Accountants
+
+
+CYNTHIA S. FOOTE, CPA                   1395 Lincoin Avenue                           + MEMBERS +
+VALERIE L. FLYNN, CPA               Jacksonville. Illinois 62650           ILLINOIS SOCIETY OF CPA
+ADAM R. WITHEE, CPA                         217-245-5121               AMERICAN INSTITUTE OF CPA
+
+SUZANNE M. STECKEL, CPA                  Fax: 217-243-3356
+                                     Email: staff@zescpa.com
+
+
+
+      REPORT ON INTERNAL CONTROL OVER FINANCIAL REPORTING AND ON
+     COMPLIANCE AND OTHER MATTERS BASED ON AN AUDIT OF FINANCIAL
+    STATEMENTS PERFORMED IN ACCORDANCE WITH GOVERNMENT AUDITING
+                                            STANDARDS
+
+                                   Independent Auditor's Report
+
+Honorable Mayor and Members
+ of the Village Board
+Village of New Berlin, Illinois
+
+We have audited, in accordance with the auditing standards generally accepted in the United
+States of America and the standards applicable to financial audits contained in Government
+Auditing Standards issued by the Comptroller General of the United States (Government
+Auditing Standards), the modified cash basis financial statements of the governmental
+activities, the business-type activities, and each major fund of Village of New Berlin, Illinois as
+of and for the year ended April 30, 2024, and the related notes to the financial statements,
+which collectively comprise Village of New Berlin, Illinois’ basic financial statements, and
+have issued our report thereon dated November 20, 2024 which was qualified due to
+management not providing sufficient appropriate evidence that the Village is eligible to
+receive the large overpayments of payroll taxes from the Department of the Treasury
+reported as revenue in the Governmental Activities and General Fund.                   The total
+overpayments received are material to the General Fund and the Governmental Activities
+and could have a substantial effect on the Village’s financial statements.
+
+Report on Internal Control over Financial Reporting
+
+In planning and performing our audit of the modified cash basis financial statements, we
+considered Village of New Berlin, Illinois’ internal control over financial reporting (internal
+control) as a basis for designing audit procedures that are appropriate in the circumstances
+for the purpose of expressing our opinions on the modified cash basis financial statements,
+but not for the purpose of expressing an opinion on the effectiveness of Village of New Berlin,
+Illinois’ internal control. Accordingly, we do not express an opinion on the effectiveness of
+Village of New Berlin, Illinois’ internal control.
+
+A deficiency in internal control exists when the design or operation of a control does not allow
+management or employees in the normal course of performing their assigned functions, to
+prevent, or detect and correct misstatements on a timely basis.
+
+
+
+
+                                                     49
+A material weakness is a deficiency, or a combination of deficiencies, in internal control, such
+that there is a reasonable possibility that a material misstatement of Village of New Berlin,
+Illinois’ modified cash basis financial statements will not be prevented, or detected and
+corrected on a timely basis. A significant deficiency is a deficiency, or a combination of
+deficiencies, in internal control that is less severe than a material weakness, yet important
+enough to merit attention by those charged with governance.
+
+Our consideration of internal control was for the limited purpose described in the first
+paragraph of this section and was not designed to identify all deficiencies in internal control
+that might be material weaknesses or significant deficiencies and therefore, material
+weaknesses or significant deficiencies may exist that were not identified. However, as
+described below, we did identify certain deficiencies in internal control that we consider to be
+material weaknesses.
+
+
+2024-001 Finding
+
+The accounting function is controlled by a limited number of individuals resulting in the
+inadequate segregation of duties. The Village has segregated duties where possible but the
+small number of personnel limits the overall effectiveness of the internal control.
+
+2024-001 Response
+
+
+The Village is aware of this issue and will closely monitor, review and approve all financial
+related transactions. It is not cost feasible to acquire additional personnel.
+
+2024-002 Finding
+
+Several internal control deficiencies were noted when reviewing payroll. These items
+included, but are not limited to, the following: 1) an employee was to be paid $25 per hour in
+accordance with the board approval but was being paid $30 per hour, 2) IMRF reports were
+being filed late and payments were made after the due date, 3) documentation for vacation
+and comp time accruals at April 30, 2024 was not accurate, 4) 941 refunds in the amount of
+$83,060 were received with no understanding of why such refunds were being issued, 5) the
+wage authorization sheet was not signed indicating approval of the compensation amounts,
+and 6) a few elected official's salaries were increased during their term and there was no
+documentation provided to support an increase during their term of office.        Based on the
+issues noted, it was apparent that the Village was not following their internal control policies
+regarding payroll procedures.
+
+2024-002 Response
+
+
+The Village concurs with the findings regarding payroll and as of the date of this report has or
+is addressing these issues as follows:
+            1) Currently, checking into this issue as there is uncertainty of why this employee
+               was being paid more than approved
+            2) All IMRF reports have now been filed and paid
+            3) A Village official is reconciling vacation and comp time accruals.
+
+                                               50
+               4) Currently, investigating the refunds on 941 taxes
+               5) Will ensure the wage authorization sheet is signed in the future
+               6) Management         indicated   that    the   board   approved      an   increase   in   the
+                  compensation of the elected officials. However, the increase was not to go
+                  into effect until the start of the new term. Management is reviewing the
+                  situation to determine the overall effect and to correct the issue.
+
+2024-003 Finding
+
+
+Due to the lack of following internal control procedures, expenditures were approved that
+allowed restricted cash to be expended for inappropriate purposes.               In addition, expenditures
+were approved to be paid from a fund in which there was no cash available in the particular
+fund. This occurred due to the Village having a joint cash account in which several funds
+participate. There was no oversight to ensure cash balances in funds were positive.                   Some
+funds had a deficit cash balance while others had a positive balance.
+
+
+2024-003 Response
+
+
+The board will be more diligent in reviewing financial statements at each board meeting to
+ensure there is an adequate amount of cash in a fund to cover that fund’s expenditures. The
+board will ensure restricted funds are only used for their intended purpose. The Village will
+restore all restricted funds to the proper balances.
+
+
+2024-004 Finding
+
+
+Due   to   a   lack   of following    internal   control     procedures,   several   expenditures    lacked
+documentation of board approval.
+
+
+2024-004 Response
+
+
+The Village will implement a procedure to ensure all expenditures are approved by the Board
+and documentation will be maintained regarding this approval.
+
+
+Report on Compliance and Other Matters
+
+
+As part of obtaining reasonable assurance about whether Village of New Berlin,                       Illinois’
+modified cash basis financial statements are free from material misstatement, we performed
+tests of its compliance with certain provisions of laws, regulations, contracts, and grant
+agreements,     noncompliance with which          could have      a direct and    material effect on the
+modified cash basis financial statements. However, providing an opinion on compliance with
+those provisions was not an objective of our audit and, accordingly, we do not express such
+an opinion. The results of our tests disclosed the following instances of noncompliance or
+other matters that are required to be reported under Government Auditing Standards, and
+which are described below.
+
+
+
+                                                        51
+2024-005 Finding
+
+
+The Village made unapproved interfund loans during the year.           The Village has a joint cash
+account in   which     the   Village allowed   Motor Fuel Tax   Fund    to pay   for General   Fund
+expenditures and Water Fund to pay General Fund expenditures, Sewer Fund expenses and
+Internet Fund expenses.
+
+
+2024-005 Response
+
+
+The board will formally approve and make interfund loans rather than allowing expenses to
+be paid from the incorrect fund.
+
+
+2024-006 Finding
+
+
+The Village expended restricted Motor Fuel Tax funds in the amount of $67,016 on improper
+expenditures.     This was the result of the Village having a joint cash account in which General
+Fund expenditures were allowed from the joint cash account in excess of General Fund cash
+available, thereby, expending Motor Fuel Tax Funds for the General Fund expenditures.            In
+addition, the General Fund has loaned the Internet Fund $1,222,123 of which $232,050 is
+restricted funds.    These restricted funds are for IMRF, Audit and Liability property taxes
+collected in the current year and prior years but unexpended for the restricted purpose as of
+April 30, 2024.
+
+
+2024-006 Response
+
+
+In the future, the board will ensure a thorough review of the financial statements is performed
+monthly including a review of the cash balances by fund.         The board will ensure cash is
+available in particular funds when bills are paid and will ensure restricted funds are not used
+for inappropriate expenditures. The Village will work towards restoring the restricted balances
+to the correct amounts.
+
+
+2024-007 Finding
+
+
+In regards to payroll, several IMRF reports were not filed timely and payments were not made
+by the due dates.
+
+
+2024-007 Response
+
+
+The board will implement a review process to ensure all required reports are filed timely.
+
+
+
+
+                                                 52
+2024-008 Finding
+
+
+In regards to payroll, a few elected officials received a salary increase during their term in
+office and no documentation has been provided indicating this increase had been adopted
+prior to commencement of their term of office.       Illinois state law prohibits an elected official's
+compensation from being increased or diminished during the official’s term of office unless a
+pay schedule is adopted prior to the commencement of the term of any of the impacted
+officials, and the pay schedule adopted indicates a future effective date that follows the
+provisions of setting that compensation.
+
+
+2024-008 Response
+
+
+Management believes this was an error due to a misunderstanding by a new bookkeeper of
+when the increase was to take place.       Management is reviewing this issue to determine the
+overall impact and to take steps to correct this.
+
+
+Village of New Berlin, Illinois’ Responses to Findings
+
+
+Government Auditing Standards requires the auditor to perform limited procedures on the
+Village of New Berlin, Illinois’ responses to the findings identified in our audit which are
+described above. Village of New Berlin, Illinois’ responses were not subjected to the auditing
+procedures applied       in the audit of the modified     cash    basis financial statements and,
+accordingly, we express no opinion on the responses.
+
+Purpose of This Report
+
+
+The purpose of this report is solely to describe the scope of our testing of internal control and
+compliance and the results of that testing, and not to provide an opinion on the effectiveness
+of Village of New Berlin, Illinois’ internal control or on compliance. This report is an integral
+part of an audit performed in accordance with Government Auditing Standards in considering
+Village of New Berlin,      Illinois’ internal control      and    compliance.    Accordingly,    this
+communication is not suitable for any other purpose.
+
+
+
+
+Jacksonville, Illinois
+November 20, 2024
+
+
+
+
+                                                53
+
